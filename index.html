@@ -1,17 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#fafaf7" />
+    <meta name="theme-color" content="#0c2340" />
+    <script>
+      try {
+        if (localStorage.getItem('sk-theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch {}
+    </script>
     <meta name="description" content="Site Killick connects your people, work, safety, tools and fleet. Leave the site at the site." />
-    <link rel="icon" type="image/png" href="./SiteKillick_Final_Master_4096px.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>Site Killick | Construction Operations</title>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <div id="app"></div>
-    <noscript>Enable JavaScript to view the interactive site story and proposed workflow examples.</noscript>
+    <noscript>Enable JavaScript to use the interactive examples and forms.</noscript>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

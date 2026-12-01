@@ -1,6 +1,6 @@
 # Site Killick
 
-Site Killick is a construction operations product preview for coordinating people, safety, equipment, fleet and owner reporting. Its homepage tells “The Owner Who Can Never Leave” story and places a compact Three.js construction model in the story visual, where the owner illustration was previously shown. The architectural sequence completes in 12 seconds at reduced scale. It is illustrative, not a live customer project or measured result. The animation supports pause and reduced motion, and the story can be skipped.
+Site Killick’s website introduces the construction operations platform, its hardware, workflows for 15 roles, and Killick AI. The client redesign supports dark and light themes across desktop, tablet, and phone.
 
 ## Run locally
 
@@ -9,12 +9,8 @@ npm install
 npm run dev
 ```
 
-Vite serves the site at `http://localhost:5173`. `npm run build` creates the production bundle and directly accessible prerendered pages in `dist`; `npm run preview` serves that build. `npm test` runs the focused pricing and configuration checks.
+Vite serves the site at `http://localhost:5173`. Run `npm run build` to generate the production bundle and prerendered pages in `dist`. Run `npm run preview` to serve that build.
 
-See [SITE_IMPLEMENTATION.md](SITE_IMPLEMENTATION.md) for the routes, preview data, environment settings and integration boundaries.
+`npm test` runs the unit and route checks. With Playwright and Chrome installed, `npm run test:browser` checks the responsive layouts, theme persistence, and core interactions against the dev server. Set `SITE_URL` to test a preview server and `CAPTURE_REDESIGN=1` to save screenshots under `artifacts/client-redesign`.
 
-## Optional public configuration
-
-Copy `.env.example` to `.env` and set only the public values needed by your deployment. `VITE_CONTACT_EMAIL` enables an email draft for the visitor to review and send. `VITE_API_BASE` connects the enquiry form to an API that implements `POST /api/v1/inquiries/submit`. `VITE_APP_URL` adds a link to a separately hosted workspace. Never put credentials or private keys in a `VITE_` variable.
-
-The owner story advances with ordinary scrolling and remains skippable. The construction model is an architectural illustration; it does not represent a customer site or replace final custom 3D owner-story production.
+See [SITE_IMPLEMENTATION.md](SITE_IMPLEMENTATION.md) for the route map, content approval requirements, and public deployment settings.

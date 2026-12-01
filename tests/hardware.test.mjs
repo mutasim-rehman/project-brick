@@ -1,43 +1,26 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { loadRoute } from '../src/site/redesignRoutes.js';
 
-globalThis.location = new URL('https://example.com/hardware');
-const { hardwarePage } = await import('../src/site/hardware.js');
-const { platformPage, rolesPage, homePage, aboutPage } = await import('../src/site/pages.js');
-const { pricingPage } = await import('../src/site/pricing.js');
-const { contactPage } = await import('../src/site/contact.js');
+const render = async path => (await loadRoute(path)).render();
 
-test('hardware page is a four-device scroll story with a chapter rail', () => {
-  const html = hardwarePage();
-  for (const id of ['hardware-overview', 'nfc-badge', 'guard-tag', 'tool-tag', 'vehicle-gateway', 'operating-picture']) {
-    assert(html.includes(`id="${id}"`), id);
-  }
-  assert(html.includes('class="chapter-rail"'));
-  assert(html.includes('Sample record'));
+test('hardware retains four devices and links to the hardware terms', async () => {
+  const html = await render('/hardware');
+  for (const id of ['nfc-badge', 'guard-tag', 'tool-tag', 'vehicle-gateway']) assert(html.includes(`id="${id}"`), id);
+  assert.equal((html.match(/data-device="/g) || []).length, 4);
   assert(html.includes('href="/legal/hardware"'));
-  assert(!html.includes('$'));
 });
 
-test('home, platform, roles, pricing, about and contact use the hardware story layout', () => {
-  const home = homePage();
-  const platform = platformPage();
-  const roles = rolesPage();
-  const pricing = pricingPage();
-  const about = aboutPage();
-  const contact = contactPage();
-  for (const html of [home, platform, roles, pricing, about, contact]) {
-    assert(html.includes('class="story-hero'));
-    assert(html.includes('class="chapter-rail"'));
-    assert(html.includes('class="story-summary"'));
-  }
-  assert(home.includes('id="construction-model"'));
-  assert(platform.includes('id="module-people"'));
-  assert(platform.includes('id="module-intelligence"'));
-  assert(roles.includes('id="role-business-owner"'));
-  assert(roles.includes('id="role-fleet-manager"'));
+test('active page renderers expose the complete frontend flows', async () => {
+  const [pricing, contact, learning, platform, about] = await Promise.all(['/pricing', '/contact', '/how-it-works', '/platform', '/about'].map(render));
+  assert(pricing.includes('id="pricing-form"'));
   assert(pricing.includes('id="pricing-hardware"'));
-  assert(pricing.includes('href="/hardware"'));
-  assert(!pricing.includes('$'));
-  assert(about.includes('id="about-name"'));
-  assert(contact.includes('id="contact-form"') || contact.includes('Enquiries are not open'));
+  assert(pricing.includes('Pricing pending'));
+  assert(contact.includes('data-request-step="2"'));
+  assert(contact.includes('name="timezone"'));
+  assert(contact.includes('Download my brief'));
+  assert.equal((learning.match(/data-role-link=/g) || []).length, 15);
+  assert(learning.includes('Training videos are being prepared'));
+  assert(platform.includes('Workflow context and availability'));
+  assert(about.includes('Atlantic Canadian'));
 });

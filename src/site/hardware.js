@@ -51,7 +51,7 @@ const gateway = `<svg viewBox="0 0 320 260" aria-hidden="true">
   <rect x="98" y="148" width="28" height="18" rx="4" fill="var(--lime)"/>
 </svg>`;
 
-const devices = [
+export const devices = [
   {
     id: 'nfc-badge',
     rail: 'NFC',

@@ -1,33 +1,28 @@
 # Site Killick website
 
-## Run
+The redesigned homepage connects the owner story to a five-area site explorer. Platform uses the client’s product screenshots in both themes, plus interactive sample records. Hardware walks through the NFC badge, Guard Tag, Tool Tag, and vehicle gateway. How It Works covers 15 roles and includes the existing written onboarding guides. Killick AI shows seven example conversations and the human review step.
 
-- Install dependencies with `npm install`.
-- Start development with `npm run dev` (Vite defaults to `http://localhost:5173`).
-- Run `npm run build` to create the production bundle and prerendered pages in `dist`.
-- Use `npm run preview` to serve the production build.
-- `npm test` runs focused pricing and configuration checks. `npm run test:browser` is an optional Playwright browser check; Playwright and a supported browser must be installed separately.
+## Routes
 
-## Pages and product preview
+- `/`, `/platform`, `/hardware`, `/how-it-works`, `/killick-ai`, and `/pricing`
+- `/book-a-demo` for demo, trial, and quote requests
+- `/contact` for detailed enquiries and optional meeting preferences
+- `/about`, `/legal`, eleven individual policy routes, and `/sign-in` for configured workspaces
 
-Routes include the homepage, Platform, How It Works, Pricing, Contact, About, a legal index, individual policy pages, workspace access when an application URL is configured, and a not-found view. The build writes directly accessible HTML for known routes. Static hosting should serve directory `index.html` files and use `404.html` for unknown paths.
+The build uses the same page renderers for browser navigation and prerendered HTML. Static hosting should serve directory `index.html` files and use `404.html` for unknown paths. The dark theme is the first-visit default. Theme preferences are saved locally.
 
-The homepage leads with “The Owner Who Can Never Leave.” The story visual shows a compact Three.js construction model in place of the previous owner illustration. The architectural sequence completes in 12 seconds and is framed at reduced scale. Native scrolling advances the story copy; visitors can skip the story or pause the construction animation, and reduced-motion preferences show a still completed model. This architectural illustration is not a live jobsite or customer project. Final custom 3D owner-story production remains a separate deliverable. The page continues into the existing interactive workflow previews, which are visibly marked as sample data and proposed workflows.
+## Content and enquiry handling
 
-Platform and role pages explain six connected operational areas and provide interactive workflow examples. Each workflow is visibly marked as sample data and a proposed workflow. It does not connect to an account or store operational records. The Pricing page lists the planned configurator inputs but does not show estimates until approved regional price lists and price-hold terms are available. No sample prices or discounts are presented.
+- Platform images come from the client’s supplied design screens. Additional tabs use written examples where a product screenshot was unavailable. Roles and Killick AI use sample records.
+- Pricing saves and downloads configuration drafts and can attach them to a quote request. Add approved regional pricing to `src/site/commercialData.js`. The published experience currently displays “Pricing pending” and accepts quote requests.
+- Book a Demo collects an enquiry. Trial access and meeting times require follow-up. Contact can export a tentative personal calendar reminder for a preferred time.
+- The legal index and individual policies show their review status. Publish the approved text, publication dates, and versions after legal review.
 
-Legal and policy content is draft material for review. The site makes no claim of a completed accessibility audit, security certification, insurance coverage or binding warranty.
+## Public environment settings
 
-## Enquiry and workspace settings
+Copy `.env.example` to `.env` and set only the deployment settings you need. Values prefixed with `VITE_` are public.
 
-The contact route offers a form only when an enquiry destination is configured. Without one, it explains that enquiries are not yet open and links to the workflow preview and pricing information. There is no appointment booking, waitlist submission or email delivery in the unconfigured preview.
-
-Copy `.env.example` to `.env` to configure public values:
-
-- `VITE_CONTACT_EMAIL` enables an email draft. The visitor reviews and sends the message in their email application; the website does not send it.
-- `VITE_API_BASE` is the origin or path prefix of an API implementing `POST /api/v1/inquiries/submit`. A successful JSON response must include `inquiryRef`. The server must validate and safely handle submissions and calculate any approved commercial quote.
-- `VITE_APP_URL` is an HTTPS URL for a separately hosted workspace. It enables a sign-in link; authentication and the workspace are not implemented by this marketing site.
-
-The build reads these values when it prerenders pages so the static Contact and workspace-access markup matches the client configuration. `VITE_` values are public and must never contain secrets. No analytics or advertising trackers are included.
-
-The current owner story advances with ordinary scrolling. The reduced-scale Three.js construction illustration runs its sequence in 12 seconds, can be paused, and has a reduced-motion still state. Visitors can skip the story.
+- `VITE_API_BASE` enables live requests through `POST /api/v1/inquiries/submit`. The API must validate the qualification data and return an `inquiryRef`. Demo enquiries include an interest and worker range. Detailed Contact enquiries can include a meeting preference.
+- `VITE_CONTACT_EMAIL` opens an email draft when the API is unavailable in the site configuration. With neither setting configured, both forms download a local request.
+- `VITE_APP_URL` enables a link to a separately hosted workspace over HTTPS.
+- `VITE_SITE_URL` sets the production origin for canonical URLs, social metadata, and the sitemap. Leave it empty for a noindex preview.
