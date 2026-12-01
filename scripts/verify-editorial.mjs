@@ -34,8 +34,9 @@ try{
     assert.equal(await page.locator('[data-demo-result]').isVisible(),false);
   }
   await page.goto(root+'/how-it-works');
-  for(const button of await page.locator('[data-workflow-stage]').all()){
-    await button.click();assert.equal(await button.getAttribute('aria-pressed'),'true');
+  for(const link of await page.locator('[data-role]').all()){
+    await link.click();assert.equal(await link.getAttribute('aria-current'),'true');
+    assert.equal(await page.locator('.learning-checklist li').count(),7);
   }
   await page.goto(root+'/hardware');
   for(const button of await page.locator('[data-hardware-index]').all()){
@@ -46,8 +47,8 @@ try{
   await page.locator('[data-hardware-index="0"]').click();await page.waitForTimeout(1200);
   await page.screenshot({path:`${output}/hardware-stage.png`});
   await page.goto(root+'/pricing');
-  await page.locator('.pricing-factor details summary').first().click();
-  assert(await page.locator('.pricing-factor details').first().getAttribute('open')!==null);
+  await page.locator('.planner-faq details summary').first().click();
+  assert(await page.locator('.planner-faq details').first().getAttribute('open')!==null);
   for(const route of routes){
     await page.setViewportSize({width:390,height:844});
     await page.goto(root+route,{waitUntil:'domcontentloaded'});
@@ -63,5 +64,5 @@ try{
   assert.equal(await page.locator('h1 .editorial-word').first().evaluate(node=>getComputedStyle(node).transform),'none');
   assert.equal(await page.locator('.editorial-flow path').first().evaluate(node=>getComputedStyle(node).strokeDasharray),'none');
   assert.deepEqual(errors,[]);
-  console.log(`PASS: ${routes.length} routes at desktop and phone widths; six platform workflows, four workflow stages, four devices, accordion, navigation, reduced motion; no page errors.`);
+  console.log(`PASS: ${routes.length} routes at desktop and phone widths; six platform workflows, nine role guides, four devices, accordion, navigation, reduced motion; no page errors.`);
 }finally{await browser.close();}
