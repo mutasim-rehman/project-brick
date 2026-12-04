@@ -1,6 +1,7 @@
 import { bindTrainingMedia, roleGuides, rolePanel } from './learning.js';
 import { bindTabs, inlineLink, kicker, nextStep, primaryLink, sectionTitle, tabButton } from './redesignShell.js';
 import { escapeHtml as e } from './utils.js';
+import { animatePanelContent } from './referenceEffects.js';
 
 const groups = {
   Office: [
@@ -31,25 +32,26 @@ function rolePreview(role) {
   const owner = role.id === 'business-owner';
   return `<div class="role-preview"><div class="preview-chrome"><span aria-hidden="true">● ● ●</span> Site Killick — ${e(role.record)}</div><div class="role-app">
     <div class="role-app-nav" aria-hidden="true"><strong>SK</strong><span>Dashboard</span><span>People</span><span>Work</span><span>Safety</span><span>Tools</span><span>Fleet</span><span>Reports</span></div>
-    <div class="role-app-content"><div class="heading-row"><h4>${e(role.record)}</h4><span class="preview-badge">For review</span></div>
-      <div class="role-stats">${(owner ? [['Sites live', '3'], ['Open exceptions', '4'], ['Need you', '2']] : [['Assigned', '4'], ['In review', '2'], ['Complete', '3']]).map(([label, value]) => `<div><small>${label}</small><strong>${value}</strong></div>`).join('')}</div>
-      ${(owner ? [['Overtime trend — Site 3', 'Review'], ['Invoice — Concrete', 'Approve'], ['New hire — Scaffold B', 'Closed']] : [[role.record, 'Review'], ['Supporting record', 'Ready'], ['Previous follow-up', 'Closed']]).map(([label, status]) => `<div class="role-app-row"><span>${e(label)}</span><span>${status}</span></div>`).join('')}
-    </div></div></div><p class="example-caption">Example workflow · sample data</p>`;
+    <div class="role-app-content"><div class="heading-row" data-role-target="2"><h4>${e(role.record)}</h4><span class="preview-badge">${owner ? 'Approve 2 items' : 'For review'}</span></div>
+      <div class="role-stats" data-role-target="0">${(owner ? [['Sites live', '3'], ['Open exceptions', '4'], ['Need you', '2']] : [['Assigned', '4'], ['In review', '2'], ['Complete', '3']]).map(([label, value]) => `<div><small>${label}</small><strong>${value}</strong></div>`).join('')}</div>
+      <div class="role-app-list" data-role-target="1">${(owner ? [['Overtime trend — Site 3', 'Review'], ['Invoice — Concrete', 'Approve'], ['New hire — Scaffold B', 'Closed']] : [[role.record, 'Review'], ['Supporting record', 'Ready'], ['Previous follow-up', 'Closed']]).map(([label, status]) => `<div class="role-app-row"><span>${e(label)}</span><span>${status}</span></div>`).join('')}</div>
+    </div></div></div><p class="example-caption">Example interface · sample data</p>`;
 }
 
 function roleDetails(role) {
   const guideId = role.id === 'payroll-office-admin' ? 'payroll-or-office-administrator' : role.id;
   const guide = roleGuides.find(item => item.id === guideId);
-  return `<div class="heading-row role-heading"><div>${kicker(role.group)}<h3>${e(role.title)}</h3><p>${e(role.tag)}</p></div><span class="preview-badge">${role.group === 'Office' ? 'Desktop &amp; tablet' : 'Tablet &amp; phone'}</span></div>
-    <div class="role-panel-layout"><div class="role-records">${[['Need', role.need], ['Record', role.record], ['End of day', role.decision]].map(([label, copy]) => `<div class="panel">${kicker(label)}<p>${e(copy)}</p></div>`).join('')}</div><div>${rolePreview(role)}</div></div>
-    ${guide ? `<details class="role-guide" id="role-guide"><summary>Read the onboarding and training guide</summary>${rolePanel(guide)}</details>` : ''}
-    ${inlineLink('/book-a-demo?role=' + encodeURIComponent(role.title), 'Try it as this role →')}`;
+  const owner = role.id === 'business-owner';
+  const steps = [owner ? 'Reads a one-page summary of yesterday across every site.' : role.need, owner ? 'Approves the two items that genuinely need an owner.' : `Works from ${role.record.toLowerCase()}.`, owner ? 'Logs off knowing who owns every open item.' : role.decision];
+  return `<div class="heading-row role-heading"><div>${kicker(owner ? 'Intelligence & admin' : role.group)}<h3>${e(role.title)}</h3><p>${e(role.tag)}</p></div><span class="preview-badge">${role.group === 'Office' ? 'Desktop &amp; tablet' : 'Tablet &amp; phone'}</span></div>
+    <div class="role-panel-layout"><div class="role-records">${['Morning · Top numbers', 'Midday · The list', 'End of day · Main button'].map((label, i) => `<button type="button" class="panel" data-role-stage="${i}" aria-pressed="false"><span class="kicker">${label}</span><span>${e(steps[i])}</span></button>`).join('')}<p class="role-spotlight" role="status">Select a step to highlight the screen.</p></div><div class="role-screen">${rolePreview(role)}${inlineLink('/book-a-demo?role=' + encodeURIComponent(role.title), 'Try it as this role, free for 30 days →')}</div></div>
+    ${guide ? `<details class="role-guide" id="role-guide"><summary>Read the onboarding and training guide</summary>${rolePanel(guide)}</details>` : ''}`;
 }
 
 export function rolesPage() {
   return `<section class="blueprint-band page-hero"><div class="wrap">${kicker('Sheet 04 / How it works · By role')}<h1>Workflows for <em>each role.</em></h1><p class="hero-lede">Fifteen roles, one shared record. Every role follows three steps: what they need, the record they work from, and the review they own.</p><ul class="process-pills"><li>01 Need</li><li>02 Record</li><li>03 Review — a person decides</li></ul></div></section>
   <section class="wrap section" id="roles">
-    ${sectionTitle('Role explorer · 15 roles', 'A day in Site Killick, by role.', 'Pick a role to see what they work with through the day and where they make a decision.')}
+    ${sectionTitle('Role explorer · 15 roles', 'A day in Site Killick, by role.', 'Pick a role to see how it uses Site Killick through the day and the screen they work in.')}
     <div class="explorer-layout role-explorer"><div id="role-tabs" class="role-tabs" role="tablist" aria-orientation="vertical" aria-label="Construction roles">${Object.keys(groups).map((group, i) => `<div class="role-group ${i === 2 ? 'fleet-group' : ''}" role="group" aria-label="${e(group)}">${kicker(e(group))}<div class="pill-tabs">${roles.filter(role => role.group === group).map(role => tabButton('role', role.id, e(role.title), role === roles[0])).join('')}</div></div>`).join('')}</div>
       <div id="role-panel" class="panel explorer-panel" role="tabpanel" tabindex="0" aria-labelledby="role-tab-business-owner">${roleDetails(roles[0])}</div>
     </div>
@@ -69,6 +71,7 @@ export function bindRolesPage(refreshIcons) {
       panel.setAttribute('aria-labelledby', tab.id);
       bindTrainingMedia(panel);
       refreshIcons();
+      animatePanelContent(panel.querySelector('.role-panel-layout'));
     }
     if (!syncing) {
       const url = new URL(location.href);
@@ -85,6 +88,16 @@ export function bindRolesPage(refreshIcons) {
   }
   bindTrainingMedia(panel);
   restore();
+  panel.addEventListener('click', event => {
+    const stage = event.target.closest('[data-role-stage]');
+    if (!stage) return;
+    const selected = stage.getAttribute('aria-pressed') !== 'true';
+    const index = Number(stage.dataset.roleStage);
+    panel.querySelectorAll('[data-role-stage]').forEach(button => button.setAttribute('aria-pressed', String(selected && button === stage)));
+    panel.querySelectorAll('[data-role-target]').forEach(target => target.classList.toggle('is-spotlight', selected && Number(target.dataset.roleTarget) === index));
+    panel.querySelector('.role-preview').classList.toggle('has-spotlight', selected);
+    panel.querySelector('.role-spotlight').textContent = selected ? ['Morning step · top numbers', 'Midday step · the list on this screen', 'End-of-day step · the main action'][index] : 'Select a step to highlight the screen.';
+  });
   window.addEventListener('popstate', restore);
   document.querySelectorAll('[data-role-link]').forEach(link => link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -102,6 +115,7 @@ const aiSteps = [
   ['Approve', 'You make the call', 'A person reviews and approves the draft before it is sent, filed or changed.'],
 ];
 const features = [
+  ['plans', 'Answers from your plans', 'Specs off the drawings, with the page', 'Ask about a drawing or specification and get an answer with the source page attached.', 'What fire rating is shown for the stairwell door?', 'The sample door schedule lists a 90-minute rating for that door. Check the current revision on the source sheet before ordering.', 'Example drawing · Door schedule A-602'],
   ['speech', 'Speech to command', 'Talk to it, hands-free', 'Hold the mic and say what you need. Killick AI turns it into the right record or action for review.', 'Log two hours overtime for Crew 4 today and let the PM know.', 'I drafted two overtime hours for Crew 4, marked them for supervisor review and prepared a note to the project manager.', 'Timesheets · Crew 4'],
   ['languages', 'Multiple languages', 'Ask in your own language', 'Teams can ask questions about site records in the language they work in.', '¿Dónde está el nivel láser 14?', 'El último registro indica que el nivel láser 14 está en el almacén del sitio.', 'Tool custody · Laser level 014'],
   ['anywhere', 'Ask anywhere, on the spot', 'Context-aware on every screen', 'Ask about the screen you’re on, with the record already in context.', 'Who’s still on site at Tower B?', 'Three crew members are recorded on site. One shift has an open clock-out for the supervisor to check.', 'Attendance · Tower B'],
@@ -134,7 +148,7 @@ export function aiPage() {
   </div></section>
   <section class="wrap section">${sectionTitle('How it works · Step by step', 'From a question to a finished task.')}<div class="cards four-cards ai-steps">${aiSteps.map(([label, title, copy], i) => `<article class="panel"><div class="heading-row"><span class="tab-number">${i + 1}</span>${kicker(label)}</div><h3>${title}</h3><p>${copy}</p></article>`).join('')}</div></section>
   <section class="blueprint-band section" id="ai-features"><div class="wrap">${sectionTitle('Features · Try each one', 'Everything Killick AI can do.', 'Pick a feature to see an example conversation.')}
-    <div class="explorer-layout"><div id="ai-tabs" class="stacked-tabs" role="tablist" aria-orientation="vertical" aria-label="Killick AI features">${features.map(([id, title, short], i) => tabButton('ai', id, `<span class="tab-number">0${i + 1}</span><span><strong>${title}</strong><small>${short}</small></span>`, i === 0)).join('')}</div><div class="panel explorer-panel" id="ai-panel" role="tabpanel" aria-labelledby="ai-tab-speech" tabindex="0">${conversation(features[0])}</div></div>
+    <div class="explorer-layout"><div id="ai-tabs" class="stacked-tabs" role="tablist" aria-orientation="vertical" aria-label="Killick AI features">${features.map(([id, title, short], i) => tabButton('ai', id, `<span class="tab-number">0${i + 1}</span><span><strong>${title}</strong><small>${short}</small></span><span class="tab-arrow" aria-hidden="true">›</span>`, i === 0)).join('')}</div><div class="panel explorer-panel" id="ai-panel" role="tabpanel" aria-labelledby="ai-tab-plans" tabindex="0">${conversation(features[0])}</div></div>
   </div></section>
   <section class="wrap section ai-comparison">${sectionTitle('Where the time goes back', 'Less chasing. Fewer evenings on admin.')}
     <div class="panel comparison-table"><div class="comparison-head" aria-hidden="true"><span>Task</span><span>Today</span><span>With Killick AI</span></div>${comparisons.map(([task, before, after]) => `<article><h3>${task}</h3><p><span>Today</span>${before}</p><p><span>With Killick AI</span>${after}</p></article>`).join('')}</div>
@@ -146,7 +160,9 @@ export function aiPage() {
 export function bindAiPage() {
   const panel = document.querySelector('#ai-panel');
   bindTabs(document.querySelector('#ai-tabs'), tab => {
+    if (panel.getAttribute('aria-labelledby') === tab.id) return;
     panel.innerHTML = conversation(features.find(feature => feature[0] === tab.dataset.value));
     panel.setAttribute('aria-labelledby', tab.id);
+    animatePanelContent(panel.querySelector('.ai-conversation'));
   });
 }

@@ -1,5 +1,6 @@
 import { appUrl } from './shared.js';
 import { icon } from './utils.js';
+import { bindSiteChat, renderSiteChat } from './siteChat.js';
 
 export const productNav = [
   ['/platform', 'Platform'], ['/hardware', 'Hardware'], ['/how-it-works', 'How it works'],
@@ -37,7 +38,7 @@ function links(items, path) {
 }
 
 export function renderShell(path, page) {
-  return `<header class="site-header"><div class="header-inner">
+  return `<div class="site-atmosphere" aria-hidden="true"><span></span><span></span><span></span></div><header class="site-header"><div class="header-inner">
     <a class="wordmark" href="/" aria-label="Site Killick home">SITEKILLICK</a>
     <nav class="desktop-nav" aria-label="Main navigation">${links(productNav, path)}</nav>
     <div class="header-actions">
@@ -53,7 +54,7 @@ export function renderShell(path, page) {
     <nav aria-label="Product"><h2>Product</h2>${links(productNav)}</nav>
     <nav aria-label="Company"><h2>Company</h2>${links([['/book-a-demo', 'Book a demo'], ['/contact', 'Contact'], ['/about', 'About'], ...(appUrl ? [['/sign-in', 'Sign in']] : [])])}</nav>
     <nav aria-label="Legal"><h2>Legal</h2>${links([['/legal/terms', 'Terms of Use'], ['/legal/privacy', 'Privacy Policy'], ['/legal/security', 'Security disclosure'], ['/legal', 'All policies']])}</nav>
-  </div><div class="wrap footer-bottom">© ${new Date().getFullYear()} Site Killick. Product preview · feature availability is confirmed during your pilot.</div></footer>`;
+  </div><div class="wrap footer-bottom">© ${new Date().getFullYear()} Site Killick. Product preview — feature availability is confirmed during your pilot.</div></footer>${renderSiteChat(demoUrl)}`;
 }
 
 export function bindShell() {
@@ -90,7 +91,8 @@ export function bindShell() {
       menu.focus();
     }
   });
-  matchMedia('(min-width: 961px)').addEventListener('change', event => { if (event.matches) setMenu(false); });
+  matchMedia('(min-width: 901px)').addEventListener('change', event => { if (event.matches) setMenu(false); });
+  bindSiteChat();
 }
 
 export function bindTabs(list, render) {
