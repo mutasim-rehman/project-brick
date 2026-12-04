@@ -266,7 +266,7 @@ fieldset { margin: 0; min-inline-size: 0; }
 :root[data-theme="light"] .platform-redesign:not([data-screens]) .product-dark,
 .platform-redesign[data-screens="light"] .product-dark { display: none; }
 .product-hero-desktop { background: transparent; box-shadow: none; }
-.product-hero-desktop img { aspect-ratio: 1130 / 752; }
+.product-hero-desktop img { width: 100%; height: auto; display: block; object-fit: contain; }
 .module-jump { display: flex; gap: 14px; align-items: center; justify-content: space-between; padding: 6px 10px; border: 1px solid var(--border); background: var(--soft); border-radius: 24px; margin-top: 18px; }
 .module-links { display: flex; flex-wrap: wrap; gap: 8px 14px; padding-inline: 7px; }
 .module-links .inline-link { font-family: var(--sans); font-size: .76rem; color: var(--text); text-decoration: none; }
@@ -288,9 +288,9 @@ fieldset { margin: 0; min-inline-size: 0; }
 .product-copy li::marker { color: var(--gold-text); }
 .product-copy .inline-link { display: inline-block; margin-top: 14px; }
 .product-tabs { margin-bottom: 11px; }
-.product-view { aspect-ratio: 663 / 438; }
-.product-view .product-image { height: 100%; }
-.product-view img { height: 100%; object-fit: cover; }
+.product-view { min-height: 0; }
+.product-view .product-image { height: auto; background: #0b1220; }
+.product-view img { width: 100%; height: auto; display: block; object-fit: contain; }
 .product-preview { min-height: 100%; overflow: hidden; }
 .product-preview-body { padding: clamp(28px, 6vw, 85px) 24px 28px; text-align: center; }
 .product-preview-body p { margin: 13px auto 20px; max-width: 27rem; }
@@ -306,7 +306,8 @@ fieldset { margin: 0; min-inline-size: 0; }
 .example-record > details { margin-top: 12px; }
 .pocket-layout { display: grid; grid-template-columns: minmax(0, .65fr) minmax(0, 1fr); align-items: center; gap: 40px; }
 .pocket-phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
-.pocket-phones .product-image { aspect-ratio: 212 / 462; border-radius: 22px; }
+.pocket-phones .product-image { aspect-ratio: auto; max-width: 240px; border-radius: 22px; background: #0b1220; }
+.pocket-phones .product-image img { width: 100%; height: auto; display: block; object-fit: contain; }
 .pocket-phones .product-image:nth-child(2) { transform: translateY(27px); }
 
 /* Hardware */
