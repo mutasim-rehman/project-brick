@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Site Killick — Killick AI</title>
+<script src="/assets/dc-runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iIq129k.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1isq129k.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1pUL8lJdhg.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iAq129k.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iEq129k.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgtIU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgtIU.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwupkp-8tFQ.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgtIU.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgtIU.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbABA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbABA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbABA.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbABA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbABA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbABA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbABA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbABA.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbABA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbABA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbABA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbABA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbABA.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbABA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbABA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a67vhpYY1Fw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a67vjpYY1Fw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a67vipYY1Fw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a67vspYY.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527LvhpYY1Fw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527LvjpYY1Fw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527LvipYY1Fw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527LvspYY.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7bvhpYY1Fw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7bvjpYY1Fw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7bvipYY1Fw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7bvspYY.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/3dbdfc81234bd786.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/1edcfd00add24ab7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/9f4d457df581f971.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/3200c2fa36ae1ea9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/b3d4ae8f6a279afb.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/8bfb02595f5ea5b0.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/7607354f1c7c3aff.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/3dbdfc81234bd786.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/1edcfd00add24ab7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/9f4d457df581f971.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/3200c2fa36ae1ea9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/b3d4ae8f6a279afb.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/8bfb02595f5ea5b0.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/7607354f1c7c3aff.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/3dbdfc81234bd786.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/1edcfd00add24ab7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/9f4d457df581f971.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/3200c2fa36ae1ea9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/b3d4ae8f6a279afb.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/8bfb02595f5ea5b0.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/7607354f1c7c3aff.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/3dbdfc81234bd786.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/1edcfd00add24ab7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/9f4d457df581f971.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/3200c2fa36ae1ea9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/b3d4ae8f6a279afb.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/8bfb02595f5ea5b0.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/7607354f1c7c3aff.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw0aXpsog.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw9aXpsog.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw2aXpsog.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aXpsog.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/2b53300fb9471520.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:var(--bg)}
+a{color:var(--acc)}a:hover{color:var(--acc2)}
+.bp{background-color:transparent;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px),linear-gradient(var(--g2) 1px,transparent 1px),linear-gradient(90deg,var(--g2) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.nav a{color:var(--tx);text-decoration:none}.nav a:hover{color:var(--acc)}
+.cta{background:#FFB547;color:#0A2342 !important;text-decoration:none;font-weight:600}.cta:hover{background:#FFC870}
+.card{color:var(--tx);text-decoration:none;background:var(--bg);display:block}.card:hover{background:var(--f1);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border-radius:24px;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 12px 40px var(--sh)}
+@keyframes skrise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.sk-anim .rv{animation:skrise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+.liq{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}.lq{position:relative;z-index:1}.liq i{position:absolute;display:block;filter:blur(70px);opacity:.55;animation:morph 18s ease-in-out infinite alternate,drift 26s ease-in-out infinite alternate}
+.liq i:nth-child(1){width:46vw;height:46vw;left:-8vw;top:-6vw;background:radial-gradient(circle at 30% 30%,#2F7DD8,rgba(10,35,66,0) 70%)}.liq i:nth-child(2){width:40vw;height:40vw;right:-10vw;top:30%;background:radial-gradient(circle at 60% 40%,var(--acc),rgba(26,79,143,0) 70%);animation-duration:22s,32s;animation-delay:-6s,-10s}.liq i:nth-child(3){width:30vw;height:30vw;left:30%;bottom:-10vw;background:radial-gradient(circle,#FFB547,rgba(122,62,18,0) 72%);opacity:.3;animation-duration:20s,28s;animation-delay:-3s,-14s}
+@keyframes morph{0%{border-radius:42% 58% 63% 37%/45% 41% 59% 55%}50%{border-radius:63% 37% 38% 62%/58% 63% 37% 42%}100%{border-radius:38% 62% 47% 53%/37% 55% 45% 63%}}@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(6vw,4vw) scale(1.12)}100%{transform:translate(-4vw,8vw) scale(.94)}}
+.glass{backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid var(--ln);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 40px var(--sh)}.nav nav a{padding:8px 14px;border-radius:999px;transition:background .3s}.nav nav a:hover{background:var(--f1)}
+.cta,.ghost{border-radius:999px !important;transition:transform .35s ease,box-shadow .3s}.cta{background:linear-gradient(180deg,var(--btnT),var(--btnB)) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 8px 26px rgba(255,181,71,.35)}:root[data-theme=light] .cta{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 6px 18px rgba(255,170,40,.28) !important}.ghost{background:var(--f1) !important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.cta:hover,.ghost:hover{transform:translateY(-1px)}.lift:hover{transform:translateY(-2px)}.lift{transition:transform .4s ease}
+@media (prefers-reduced-motion: reduce){.liq i{animation:none}.cta,.ghost,.lift{transition:none}}
+.orb{border-radius:50%;animation:morph 9s ease-in-out infinite alternate}.orb2{border-radius:50%;animation:morph 14s ease-in-out infinite alternate-reverse}
+.wave i{display:block;width:5px;height:40px;border-radius:4px;background:#FFFFFF;opacity:.9;animation:wv 1.1s ease-in-out infinite alternate}.wave.sm i{width:3px;height:14px;background:var(--acc2)}.wave i:nth-child(2){animation-delay:-.2s}.wave i:nth-child(3){animation-delay:-.5s}.wave i:nth-child(4){animation-delay:-.1s}.wave i:nth-child(5){animation-delay:-.7s}.wave i:nth-child(6){animation-delay:-.35s}.wave i:nth-child(7){animation-delay:-.6s}
+@keyframes wv{from{transform:scaleY(.25)}to{transform:scaleY(1)}}.float1{animation:fl 6s ease-in-out infinite alternate}.float2{animation:fl 7s ease-in-out infinite alternate-reverse}@keyframes fl{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+@media (prefers-reduced-motion: reduce){.orb,.orb2,.wave i,.float1,.float2{animation:none}}
+
+:root{--btnT:#FFCB78;--btnB:#FFB547;--bg:#0A2342;--tx:#F2F6FB;--tx2:#C9D7EA;--tx3:#A9BCD6;--acc:#7FD4FF;--acc2:#BDE8FF;--amb:#FFB547;--amb2:#FFCB78;--f1:rgba(255,255,255,.06);--f2:rgba(255,255,255,.1);--ln:rgba(255,255,255,.14);--ln2:rgba(255,255,255,.24);--glass:rgba(7,26,51,.5);--foot:rgba(4,14,30,.55);--g1:rgba(127,212,255,.09);--g2:rgba(127,212,255,.04);--sh:rgba(2,10,24,.4);--solid:rgba(9,30,58,.96)}
+:root[data-theme=light]{--btnT:#FFDA8F;--btnB:#FFC254;--bg:#F3F6FA;--tx:#0B1F3A;--tx2:#33465F;--tx3:#55657A;--acc:#1F5FA8;--acc2:#1F5FA8;--amb:#9A5800;--amb2:#9A5800;--f1:rgba(255,255,255,.62);--f2:rgba(255,255,255,.88);--ln:rgba(11,31,58,.1);--ln2:rgba(11,31,58,.18);--glass:rgba(255,255,255,.74);--foot:rgba(255,255,255,.6);--g1:rgba(11,31,58,.05);--g2:rgba(11,31,58,.025);--sh:rgba(11,31,58,.12);--solid:rgba(255,255,255,.97)}
+:root[data-theme=light] .liq i{opacity:.3}body{background:var(--bg) !important;transition:background .3s}
+.tl{display:none !important}:root[data-theme=light] .td{display:none !important}:root[data-theme=light] .tl{display:block !important}
+.skorb{display:inline-block;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFFFFF,#7FD4FF 45%,#2F7DD8);box-shadow:0 0 18px rgba(127,212,255,.5);animation:morph 9s ease-in-out infinite alternate}
+.sktype i{display:block;width:7px;height:7px;border-radius:50%;background:var(--tx3);animation:skb 1s ease-in-out infinite}.sktype i:nth-child(2){animation-delay:.15s}.sktype i:nth-child(3){animation-delay:.3s}@keyframes skb{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.mnav{display:none}.mnav summary{list-style:none;cursor:pointer}.mnav summary::-webkit-details-marker{display:none}.mpanel{display:none}.mnav[open] .mpanel{display:flex}.mpanel a:hover{background:var(--f2)}.modnav::-webkit-scrollbar{display:none}
+@media (max-width:900px){.nav > nav{display:none !important}.mnav{display:block;position:relative}h1{font-size:44px !important;line-height:1.05 !important}h2{font-size:32px !important;line-height:1.1 !important}.wrap{padding-left:20px !important;padding-right:20px !important}section .wrap:not(.nopad){padding-top:64px !important;padding-bottom:64px !important}[style*="repeat(4,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:560px){h1{font-size:36px !important}h2{font-size:27px !important}[style*="repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr !important}.skai{right:12px !important;bottom:12px !important}.sklbl{display:none}}
+@media (max-width:900px){.hero-stage{position:relative !important;top:auto !important;height:auto !important;min-height:0 !important;display:flex;flex-direction:column;gap:28px;padding:120px 20px 64px;overflow:visible !important}.hero-stage > p,.hero-chip,.hero-bar{display:none !important}.hero-txt{position:relative !important;left:auto !important;top:auto !important;transform:none !important;width:auto !important}.hero-logo{position:relative !important;right:auto !important;top:auto !important;transform:none !important;width:min(340px,78%) !important;height:auto !important;margin:0 auto;opacity:1 !important}.storyp{font-size:30px !important}.stackcol{gap:20px !important}.stackcol > article{position:relative !important;top:auto !important}.stackhead{position:relative !important;top:auto !important}.hwpill{display:none !important}.ph-float{right:8px !important;width:24% !important;min-width:0 !important}}
+@media (max-width:600px){.mockside{display:none !important}.float1,.float2{display:none !important}.storyp{font-size:25px !important}[style*="repeat(2,minmax(0,1fr))"]{grid-template-columns:1fr !important}.ph-float{display:none !important}}
+.tabrow{flex-wrap:nowrap !important;overflow-x:auto;max-width:100%;scrollbar-width:none;border-radius:18px !important}.tabrow::-webkit-scrollbar{display:none}.tabrow button{flex:none}
+@keyframes liqpop{0%{transform:scale(.99,1.006)}55%{transform:scale(1.004,.998)}100%{transform:none}}
+button[aria-pressed="true"],button[aria-selected="true"],button[aria-checked="true"],a[aria-current="true"]{animation:liqpop .5s cubic-bezier(.25,.8,.35,1)}
+.liqtog button[aria-pressed="true"],.spotb[aria-pressed="true"]{animation:none}
+button[aria-pressed]:not(.liqtog button),button[role="tab"],button[role="radio"]{transition:background .4s ease,color .35s ease,border-color .4s ease,box-shadow .4s ease,transform .3s ease !important}
+button[aria-pressed]:not([aria-pressed="true"]):hover,button[role="tab"]:not([aria-selected="true"]):hover,button[role="radio"]:not([aria-checked="true"]):hover{box-shadow:inset 0 0 0 1px rgba(127,212,255,.3)}
+button[aria-pressed]:active,button[role="tab"]:active,button[role="radio"]:active,.cta:active,.ghost:active{transform:scale(.993) !important;transition-duration:.18s !important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.spotfig{position:relative}.spotfig::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(300px circle at var(--mx,50%) var(--my,40%),rgba(255,255,255,.09),transparent 65%);opacity:0;transition:opacity .6s ease;z-index:3}.spotfig:hover::after{opacity:1}
+.spotb{display:flex;gap:12px;width:100%;text-align:left;background:transparent;border:1px solid transparent;border-radius:14px;padding:8px 10px;margin:0 -10px;font:inherit;color:inherit;cursor:pointer;transition:opacity .6s ease,background .5s ease,border-color .5s ease}.spotb:hover,.spotb:focus-visible{background:var(--f1);border-color:var(--ln)}
+.spotr{transition:opacity .7s ease,outline-color .7s ease,box-shadow .7s ease,border-color .7s ease}
+.spotcap{transition:color .6s ease}
+@media (prefers-reduced-motion: reduce){button[aria-pressed="true"],button[aria-selected="true"],button[aria-checked="true"],a[aria-current="true"]{animation:none}.spotb,.spotr{transition:none}}
+[id]{scroll-margin-top:100px}
+.skai{transition:opacity .25s ease,transform .25s ease}body:has(input:focus:not(#skq),select:focus,textarea:focus) .skai{opacity:0;pointer-events:none;transform:translateY(12px)}
+.mthm{display:flex}.skm .skj{opacity:var(--rv,1);transform:translate3d(0,calc((1 - var(--rv,1)) * 44px),0);animation:none !important}.skm .rv,.skm .rw{animation:none !important}@keyframes skwup{from{opacity:0;transform:translateY(.45em)}to{opacity:1;transform:none}}.skm h1 .skw{display:inline-block;animation:skwup .9s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--i,0) * 55ms + 100ms)}.skm .skwc .skw{display:inline-block;--q:clamp(0, calc(var(--sp,1) * (var(--n,6) + 1.5) - var(--i,0)), 1);opacity:var(--q);transform:translateY(calc((1 - var(--q)) * .45em))}@media (prefers-reduced-motion: reduce){.skm h1 .skw{animation:none}}@media (max-width:360px){header .nav.nav{padding:8px 10px 8px 14px !important;gap:6px !important;flex-wrap:nowrap !important}header .nav > a > span{font-size:12px !important;letter-spacing:.12em !important}header .nav > div{gap:6px !important}header .nav > div > a.cta{padding:8px 10px !important;font-size:13px !important}}.skai .skbtn{transition:opacity .25s ease,transform .25s ease}.skai.skdodge .skbtn{opacity:0;pointer-events:none;transform:translateY(12px)}@media (max-width:560px){.kplrow{padding-left:12px !important;padding-right:12px !important;font-size:13px !important}}.kref{display:inline-flex;padding:4px 9px;border-radius:999px;background:#E8EEF6;color:#0B1F3A;font-family:'IBM Plex Mono';font-size:11px}.kref2{display:inline-flex;padding:4px 10px;border-radius:999px;border:1px solid var(--ln2);font-family:'IBM Plex Mono';font-size:11px;color:var(--tx2)}@media (max-width:900px){.kcode{grid-template-columns:1fr !important}}.ksheetfs{display:none}@media (max-width:600px){.ksheet{display:none !important}.ksheetfs{display:block;position:fixed;inset:0;z-index:5000;overflow:auto;background:#F5F7FB}}@media (max-width:560px){h1{font-size:48px !important}}
+@media (max-width:900px){.nav{position:relative}.mnav{position:static !important}.mpanel{right:8px !important;top:calc(100% + 8px) !important;width:min(300px,calc(100vw - 48px)) !important}.mpanel a,.mthm{box-sizing:border-box;min-height:44px !important;padding:10px 14px !important;line-height:1.3 !important}}
+@media (max-width:900px){.thbtn{display:none !important}}
+@media (max-width:560px){.nav > a > span{font-size:14px !important;letter-spacing:.22em !important}.nav > div > a.cta{display:inline-flex !important;padding:10px 14px !important;font-size:14px !important;white-space:nowrap}}
+</style>
+</helmet>
+<div style="font-family:'Inter',system-ui,sans-serif;color:var(--tx);background:var(--bg);letter-spacing:-.035em">
+<div class="liq" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header style="position:sticky;top:0;z-index:30;padding:12px 16px 0;color:var(--tx)">
+<div class="wrap nav glass" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;min-height:64px;border-radius:28px;padding:8px 10px 8px 18px;background:var(--glass)">
+<a href="Main.dc.html" aria-label="Site Killick home" style="display:flex;align-items:center;gap:10px"><span style="font-family:'Montserrat';font-weight:500;letter-spacing:.3em;font-size:17px;padding-left:6px">SITEKILLICK</span></a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:28px;font-family:'IBM Plex Mono';font-size:14px"><a href="Platform.dc.html">Platform</a><a href="Hardware.dc.html">Hardware</a><a href="HowItWorks.dc.html">How it works</a><a href="KillickAI.dc.html" aria-current="page" style="color:var(--acc)">Killick AI</a><a href="Pricing.dc.html">Pricing</a></nav>
+<div style="display:flex;align-items:center;gap:8px"><details class="mnav" sc-camel-on-key-down="{{mnavKey}}"><summary aria-label="Menu" style="width:40px;height:40px;border-radius:50%;border:1px solid var(--ln2);background:var(--f1);display:flex;align-items:center;justify-content:center;color:var(--tx)"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><div class="mpanel" style="position:absolute;right:0;top:50px;width:250px;flex-direction:column;gap:2px;padding:10px;border-radius:22px;background:var(--solid);border:1px solid var(--ln2);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:0 20px 50px var(--sh)"><a href="Platform.dc.html" style="display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:14px;color:var(--tx);text-decoration:none;font-size:16px">Platform</a><a href="Hardware.dc.html" style="display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:14px;color:var(--tx);text-decoration:none;font-size:16px">Hardware</a><a href="HowItWorks.dc.html" style="display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:14px;color:var(--tx);text-decoration:none;font-size:16px">How it works</a><a aria-current="page" href="KillickAI.dc.html" style="display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:14px;color:var(--tx);text-decoration:none;font-size:16px;font-weight:600;background:var(--f2)">Killick AI</a><a href="Pricing.dc.html" style="display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:14px;color:var(--tx);text-decoration:none;font-size:16px">Pricing</a><button type="button" class="mthm" sc-camel-on-click="{{toggleTheme}}" style="align-items:center;gap:10px;min-height:44px;margin-top:4px;padding:10px 14px;border-radius:14px;border:1px solid var(--ln);background:var(--f1);color:var(--tx);font:inherit;font-size:15px;cursor:pointer;text-align:left"><sc-if value="{{isDark}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLight}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg></sc-if>{{themeLabel2}}</button><a href="Contact.dc.html?intent=trial" class="cta" style="margin-top:8px;padding:13px 14px;border-radius:999px;text-align:center;font-size:15px">Start free trial</a></div></details><button type="button" class="thbtn" sc-camel-on-click="{{toggleTheme}}" aria-label="{{themeLabel2}}" title="{{themeLabel2}}" style="width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--ln2);background:var(--f1);color:var(--tx);cursor:pointer;display:flex;align-items:center;justify-content:center"><sc-if value="{{isDark}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLight}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg></sc-if></button><a href="Contact.dc.html?intent=trial" class="cta" style="padding:12px 20px;border-radius:999px;font-size:15px">Start free trial</a></div>
+</div>
+</header>
+
+<section class="lq bp" style="border-bottom:1px solid var(--ln)">
+<div class="wrap" style="padding-top:80px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 440px;min-width:0">
+<p style="margin:0 0 20px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">SHEET 08 / KILLICK AI</p>
+<h1 style="margin:0;font-family:'Inter';font-weight:600;font-size:72px;line-height:1;letter-spacing:-.04em"><span class="skw" style="--i:0">Ask</span> <span class="skw" style="--i:1">a</span> <span class="skw" style="--i:2">question.</span><br><span style="color:var(--acc)"><span class="skw" style="--i:3">See</span> <span class="skw" style="--i:4">the</span> <span class="skw" style="--i:5">source.</span></span></h1>
+<p style="margin:24px 0 0;font-size:19px;line-height:1.6;color:var(--tx2);max-width:540px">Killick AI is built into every screen of Site Killick. Speak or type in any of 90+ languages, and it answers from your drawings and records, showing the sheet, page or record each answer came from. A person always approves.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px">
+<a href="Contact.dc.html?intent=trial&amp;topic=ai" class="cta" style="padding:16px 28px;border-radius:999px;font-size:17px">Try Killick AI</a>
+<a href="#demo" class="ghost" style="padding:16px 28px;border-radius:999px;font-size:17px">More examples</a>
+</div>
+<div style="margin:26px 0 0;padding:16px 18px;border-radius:18px;border:1px solid var(--ln2);background:var(--f1);font-size:15px;line-height:1.55;color:var(--tx2);max-width:560px"><strong style="color:var(--tx)">Included in every plan, with no usage limit:</strong> voice commands, notes, drafts, summaries and reading paperwork.<br><strong style="color:var(--tx)">Killick AI Pro add-on:</strong> answers from your drawings, specs and building code. $35 a month for up to 15 employees, then $2 for each additional employee. <a href="#plans">Compare</a> · <a href="Pricing.dc.html">See pricing</a></div>
+</div>
+<div style="flex:1 1 440px;min-width:0"><div class="kdemo" style="border-radius:24px;background:#F5F7FB;color:#0B1F3A;font-family:'Inter';overflow:hidden;box-shadow:0 30px 80px var(--sh);border:1px solid var(--ln2)">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:#0B1F3A;color:#FFFFFF"><span style="display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600"><span class="orb" style="width:22px;height:22px;background:radial-gradient(circle at 35% 30%,#FFFFFF,var(--acc) 45%,#2F7DD8)"></span>Killick AI</span><span style="padding:4px 10px;border-radius:999px;background:rgba(255,181,71,.2);color:#FFB547;font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.08em">KILLICK AI PRO</span></div>
+<sc-if value="{{noSheet}}" hint-placeholder-val="{{ true }}"><div style="padding:18px;display:flex;flex-direction:column;gap:12px">
+<div style="align-self:flex-end;max-width:84%;padding:12px 14px;border-radius:16px 16px 4px 16px;background:#0B1F3A;color:#FFFFFF;font-size:14px;line-height:1.5">What are the dimensions of the steel finish on the windows in unit 666?</div>
+<div style="align-self:flex-start;max-width:94%;padding:14px;border-radius:16px 16px 16px 4px;background:#FFFFFF;border:1px solid #E1E7EF;font-size:14px;line-height:1.55">
+<div>Unit 666 uses window type W-3. The steel finish is 18 ga prefinished galvanized steel in charcoal. The opening is <strong>64 1/4 in by 64 1/4 in</strong>, and the steel finish height is <strong>86 5/8 in from the slab</strong>, matching the window and patio door height.</div>
+<div style="display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:center;margin-top:12px;padding:10px;border:1px solid #E1E7EF;border-radius:12px;background:#FAFBFD">
+<div style="border-radius:8px;overflow:hidden;border:1px solid #D5DDE8"><svg class="" sc-camel-view-box="556 18 278 206" role="img" aria-label="Sample drawing: sheet A-501, page 42, revision C, with detail 7, window W-3 head and sill, highlighted" style="display:block;width:100%;height:auto;background:#F7F6F0"><rect x="0" y="0" width="850" height="530" fill="#F7F6F0"></rect><rect x="30" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 60h190M60 70h190M90 70v90M100 70v90M60 160h190M60 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 82l110 76M120 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">5</text><text x="70" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WALL SECTION · 1:5</text><rect x="300" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 60h190M330 70h190M360 70v90M370 70v90M330 160h190M330 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 82l110 76M390 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">6</text><text x="340" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">PARAPET · 1:5</text><rect x="570" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 60h190M600 70h190M630 70v90M640 70v90M600 160h190M600 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 82l110 76M660 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">7</text><text x="610" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WINDOW W-3 · HEAD &amp; SILL · 1:5</text><rect x="665" y="82" width="60" height="76" fill="#DCE8F5" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M650 78h90v8h-90zM650 154h90v8h-90z" fill="#E8960C" fill-opacity=".35" stroke="#1B2B44" stroke-width="1.2"></path><path d="M748 78v84M744 78h8M744 162h8" stroke="#1B2B44" stroke-width=".9"></path><text x="756" y="124" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><path d="M665 52v8M725 52v8M665 56h60" stroke="#1B2B44" stroke-width=".9"></path><text x="695" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><text x="610" y="184" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">FIN. HT 86 5/8" FROM SLAB</text><text x="650" y="74" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">18 GA PREFIN. STEEL, CHARCOAL</text><rect x="564" y="24" width="262" height="192" rx="6" fill="none" stroke="#E8960C" stroke-width="4"></rect><rect x="30" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 270h190M60 280h190M90 280v90M100 280v90M60 370h190M60 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 292l110 76M120 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">8</text><text x="70" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">DOOR D-2 · JAMB · 1:5</text><rect x="300" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 270h190M330 280h190M360 280v90M370 280v90M330 370h190M330 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 292l110 76M390 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">9</text><text x="340" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SLAB EDGE · 1:5</text><rect x="570" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 270h190M600 280h190M630 280v90M640 280v90M600 370h190M600 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 292l110 76M660 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">10</text><text x="610" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SOFFIT · 1:5</text><rect x="30" y="440" width="790" height="70" fill="none" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M560 440v70M680 440v70M760 440v70" stroke="#1B2B44" stroke-width="1"></path><text x="44" y="468" font-family="Inter" font-weight="600" font-size="15" fill="#1B2B44">SAMPLE PROJECT · UNIT 666</text><text x="44" y="490" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44" opacity=".8">EXTERIOR DETAILS · WINDOWS AND DOORS · SAMPLE DRAWING</text><text x="572" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">SHEET</text><text x="572" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">A-501</text><text x="692" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">PAGE</text><text x="692" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">42</text><text x="772" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">REV</text><text x="772" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">C</text></svg></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="kref">Sheet A-501</span><span class="kref">Detail 7</span><span class="kref">Page 42</span><span class="kref">Rev C</span></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button type="button" sc-camel-on-click="{{openSheet}}" style="min-height:40px;padding:0 16px;border-radius:999px;border:0;background:#0B1F3A;color:#FFFFFF;font-family:'Inter';font-size:13px;font-weight:600;cursor:pointer">Open sheet A-501</button><span style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #D5DDE8;font-size:13px;font-weight:600">Pin to task</span></div>
+</div></div></sc-if>
+<sc-if value="{{sheetOpen}}" hint-placeholder-val="{{ false }}"><div class="ksheet" role="dialog" aria-label="Sheet A-501, detail 7" style="background:#F5F7FB">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #E1E7EF;background:#FFFFFF"><button type="button" sc-camel-on-click="{{closeSheet}}" style="min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #D5DDE8;background:#FFFFFF;color:#0B1F3A;font-family:'Inter';font-size:13px;font-weight:600;cursor:pointer">← Back to answer</button><span style="font-family:'IBM Plex Mono';font-size:11px;color:#4A5A70">A-501 · DETAIL 7 · PAGE 42 · REV C</span></div>
+<p style="margin:0;padding:10px 14px;font-size:13px;color:#4A5A70;border-bottom:1px solid #E1E7EF">Your question: “What are the dimensions of the steel finish on the windows in unit 666?”</p>
+<div style="padding:12px;overflow:auto"><svg class="" sc-camel-view-box="0 0 850 530" role="img" aria-label="Sample drawing: sheet A-501, page 42, revision C, with detail 7, window W-3 head and sill, highlighted" style="display:block;width:100%;height:auto;background:#F7F6F0"><rect x="0" y="0" width="850" height="530" fill="#F7F6F0"></rect><rect x="30" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 60h190M60 70h190M90 70v90M100 70v90M60 160h190M60 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 82l110 76M120 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">5</text><text x="70" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WALL SECTION · 1:5</text><rect x="300" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 60h190M330 70h190M360 70v90M370 70v90M330 160h190M330 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 82l110 76M390 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">6</text><text x="340" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">PARAPET · 1:5</text><rect x="570" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 60h190M600 70h190M630 70v90M640 70v90M600 160h190M600 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 82l110 76M660 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">7</text><text x="610" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WINDOW W-3 · HEAD &amp; SILL · 1:5</text><rect x="665" y="82" width="60" height="76" fill="#DCE8F5" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M650 78h90v8h-90zM650 154h90v8h-90z" fill="#E8960C" fill-opacity=".35" stroke="#1B2B44" stroke-width="1.2"></path><path d="M748 78v84M744 78h8M744 162h8" stroke="#1B2B44" stroke-width=".9"></path><text x="756" y="124" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><path d="M665 52v8M725 52v8M665 56h60" stroke="#1B2B44" stroke-width=".9"></path><text x="695" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><text x="610" y="184" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">FIN. HT 86 5/8" FROM SLAB</text><text x="650" y="74" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">18 GA PREFIN. STEEL, CHARCOAL</text><rect x="564" y="24" width="262" height="192" rx="6" fill="none" stroke="#E8960C" stroke-width="4"></rect><rect x="30" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 270h190M60 280h190M90 280v90M100 280v90M60 370h190M60 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 292l110 76M120 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">8</text><text x="70" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">DOOR D-2 · JAMB · 1:5</text><rect x="300" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 270h190M330 280h190M360 280v90M370 280v90M330 370h190M330 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 292l110 76M390 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">9</text><text x="340" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SLAB EDGE · 1:5</text><rect x="570" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 270h190M600 280h190M630 280v90M640 280v90M600 370h190M600 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 292l110 76M660 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">10</text><text x="610" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SOFFIT · 1:5</text><rect x="30" y="440" width="790" height="70" fill="none" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M560 440v70M680 440v70M760 440v70" stroke="#1B2B44" stroke-width="1"></path><text x="44" y="468" font-family="Inter" font-weight="600" font-size="15" fill="#1B2B44">SAMPLE PROJECT · UNIT 666</text><text x="44" y="490" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44" opacity=".8">EXTERIOR DETAILS · WINDOWS AND DOORS · SAMPLE DRAWING</text><text x="572" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">SHEET</text><text x="572" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">A-501</text><text x="692" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">PAGE</text><text x="692" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">42</text><text x="772" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">REV</text><text x="772" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">C</text></svg></div></div></sc-if>
+</div>
+<p style="margin:12px 0 0;text-align:center;font-family:'IBM Plex Mono';font-size:11px;color:var(--tx3)">Sample drawing and answer · <a href="LegalPolicy.dc.html#ai">How Killick AI handles your drawings and data</a></p></div>
+</div>
+</section>
+
+<section class="lq">
+<div class="wrap" style="padding-top:104px;padding-bottom:88px">
+<p style="margin:0 0 14px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">HOW IT WORKS · STEP BY STEP</p>
+<h2 class="rv" style="margin:0 0 40px;font-family:'Inter';font-weight:600;font-size:46px;line-height:1.05;letter-spacing:-.035em">From a question to a finished task.</h2>
+<ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<li class="rv" style="position:relative;border-radius:24px;border:1px solid var(--ln);background:var(--f1);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);padding:26px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:{{s.bg}};color:{{s.fg}};display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono';font-size:15px;font-weight:500">{{s.n}}</span><span style="font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.1em;color:var(--tx3)">{{s.k}}</span></div>
+<h3 style="margin:22px 0 8px;font-family:'Inter';font-size:24px;font-weight:600;letter-spacing:-.02em">{{s.t}}</h3>
+<p style="margin:0;font-size:15px;line-height:1.55;color:var(--tx2)">{{s.d}}</p>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section id="demo" class="lq bp" style="border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)">
+<div class="wrap" style="padding-top:104px;padding-bottom:104px">
+<p style="margin:0 0 14px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">EXAMPLES · TRY EACH ONE</p>
+<h2 class="rv" style="margin:0 0 12px;font-family:'Inter';font-weight:600;font-size:46px;line-height:1.05;letter-spacing:-.035em">Drawings, paperwork and voice.</h2>
+<p style="margin:0 0 40px;font-size:18px;color:var(--tx2);max-width:640px">Start with the three most teams use every day. More examples are below them.</p>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<div role="group" aria-label="Killick AI features" style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<sc-for list="{{feats}}" as="f" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{f.pick}}" aria-pressed="{{f.on}}" style="display:flex;gap:14px;align-items:center;text-align:left;width:100%;min-height:64px;padding:12px 16px;border-radius:18px;border:1px solid {{f.bc}};background:{{f.bg}};backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:var(--tx);cursor:pointer;font-family:'Inter';transition:background .3s,border-color .3s"><span style="width:36px;height:36px;flex:none;border-radius:12px;background:{{f.ibg}};color:{{f.ifg}};display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono';font-size:12px">{{f.n}}</span><span style="min-width:0"><span style="display:block;font-size:16px;font-weight:600">{{f.name}}</span><span style="display:block;font-size:13px;color:var(--tx3);margin-top:2px">{{f.short}}</span></span></button></sc-for>
+<p style="margin:14px 0 4px;font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.1em;font-size:11px;color:var(--tx3)">MORE EXAMPLES</p>
+<sc-for list="{{feats2}}" as="f" hint-placeholder-count="5"><button type="button" sc-camel-on-click="{{f.pick}}" aria-pressed="{{f.on}}" style="display:flex;gap:14px;align-items:center;text-align:left;width:100%;min-height:64px;padding:12px 16px;border-radius:18px;border:1px solid {{f.bc}};background:{{f.bg}};backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:var(--tx);cursor:pointer;font-family:'Inter';transition:background .3s,border-color .3s"><span style="width:36px;height:36px;flex:none;border-radius:12px;background:{{f.ibg}};color:{{f.ifg}};display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono';font-size:12px">{{f.n}}</span><span style="min-width:0"><span style="display:block;font-size:16px;font-weight:600">{{f.name}}</span><span style="display:block;font-size:13px;color:var(--tx3);margin-top:2px">{{f.short}}</span></span></button></sc-for>
+</div>
+<div style="flex:999 1 620px;min-width:0;border-radius:28px;border:1px solid var(--ln);background:var(--glass);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);padding:28px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:20px">
+<div><h3 style="margin:0;font-family:'Inter';font-size:30px;font-weight:600;letter-spacing:-.03em">{{sel.name}}</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:var(--tx2);max-width:520px">{{sel.desc}}</p></div>
+<span style="display:flex;flex-direction:column;gap:6px;align-items:flex-end"><span style="padding:6px 12px;border-radius:999px;background:rgba(255,181,71,.16);color:var(--amb2);font-family:'IBM Plex Mono';font-size:11px">{{sel.saves}}</span><span style="padding:4px 10px;border-radius:999px;border:1px solid var(--ln2);font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.06em;color:var(--tx2)">{{sel.tier}}</span></span>
+</div>
+<div style="border-radius:20px;background:#F5F7FB;color:#0B1F3A;font-family:'Inter';overflow:hidden;box-shadow:0 20px 50px var(--sh)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#0B1F3A;color:#FFFFFF"><span style="display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600"><span class="orb" style="width:22px;height:22px;background:radial-gradient(circle at 35% 30%,#FFFFFF,var(--acc) 45%,#2F7DD8)"></span>Killick AI</span><span style="font-size:12px;color:var(--tx3)">{{sel.where}}</span></div>
+<div style="padding:18px;display:flex;flex-direction:column;gap:12px;min-height:280px">
+<div style="align-self:flex-end;max-width:78%;padding:12px 14px;border-radius:16px 16px 4px 16px;background:#0B1F3A;color:#FFFFFF;font-size:14px;line-height:1.5"><sc-if value="{{sel.voice}}" hint-placeholder-val="{{ false }}"><span style="display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:11px;color:var(--acc2)"><span class="wave sm" style="display:flex;gap:3px;align-items:center;height:16px"><i></i><i></i><i></i><i></i><i></i></span>Voice · transcribed</span></sc-if>{{sel.ask}}</div>
+<sc-if value="{{sel.hasAttach}}" hint-placeholder-val="{{ false }}"><div style="align-self:flex-end;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:#FFFFFF;border:1px solid #E1E7EF;font-size:13px"><span style="width:44px;height:56px;border-radius:6px;background:repeating-linear-gradient(0deg,#E6EBF2 0 6px,#FFFFFF 6px 10px);border:1px solid #D5DDE8"></span><span><strong>{{sel.attach}}</strong><br><span style="color:#4A5A70">Photo · just now</span></span></div></sc-if>
+<div style="align-self:flex-start;max-width:86%;padding:14px;border-radius:16px 16px 16px 4px;background:#FFFFFF;border:1px solid #E1E7EF;font-size:14px;line-height:1.55">
+<div>{{sel.answer}}</div>
+<sc-if value="{{sel.hasFields}}" hint-placeholder-val="{{ false }}"><div style="margin-top:10px;border:1px solid #E1E7EF;border-radius:10px"><sc-for list="{{sel.fields}}" as="x" hint-placeholder-count="4"><div style="display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-bottom:1px solid #EEF2F7;font-size:13px"><span style="color:#4A5A70">{{x.k}}</span><span style="font-weight:600">{{x.v}}</span></div></sc-for></div></sc-if>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px"><sc-for list="{{sel.actions}}" as="a" hint-placeholder-count="2"><span style="padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;background:{{a.bg}};color:{{a.fg}};border:1px solid {{a.bc}}">{{a.t}}</span></sc-for></div>
+<div style="margin-top:10px;font-size:11px;color:#4A5A70">Source: {{sel.source}}</div>
+</div>
+</div>
+</div>
+<p style="margin:14px 0 0;text-align:center;font-family:'IBM Plex Mono';font-size:11px;color:var(--tx3)">Example conversation · sample data</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="codes" class="lq" style="border-bottom:1px solid var(--f1)">
+<div class="wrap" style="padding-top:104px;padding-bottom:104px">
+<p style="margin:0 0 14px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">CODE QUESTIONS · KILLICK AI PRO</p>
+<h2 class="rv" style="margin:0 0 12px;font-family:'Inter';font-weight:600;font-size:46px;line-height:1.05;letter-spacing:-.035em">Your drawing and the code, kept apart.</h2>
+<p style="margin:0 0 40px;font-size:18px;line-height:1.55;color:var(--tx2);max-width:700px">Ask a code question and Killick AI answers from both sources side by side, naming the province, code edition and provision. When they disagree, it says so and sends the question to a person.</p>
+<div style="border-radius:28px;border:1px solid var(--ln);background:var(--glass);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);padding:28px;box-sizing:border-box">
+<div style="display:flex;justify-content:flex-end"><div style="max-width:620px;padding:12px 16px;border-radius:16px 16px 4px 16px;background:#0B1F3A;color:#FFFFFF;font-size:15px;line-height:1.5">What guard height do we need at the Level 3 common stair landing?</div></div>
+<div class="kcode" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px">
+<div style="border-radius:20px;border:1px solid var(--ln2);background:var(--f1);padding:22px"><p style="margin:0 0 12px;font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.1em;color:var(--acc)">FROM YOUR PROJECT DRAWINGS</p><p style="margin:0;font-size:22px;font-weight:600;letter-spacing:-.02em">Guard shown at 900 mm</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="kref2">Sheet A-301</span><span class="kref2">Detail 4</span><span class="kref2">Rev B</span></div></div>
+<div style="border-radius:20px;border:1px solid var(--ln2);background:var(--f1);padding:22px"><p style="margin:0 0 12px;font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.1em;color:var(--acc)">FROM THE BUILDING CODE</p><p style="margin:0;font-size:22px;font-weight:600;letter-spacing:-.02em">At least 1 070 mm</p><p style="margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--tx2)">The general minimum for guards. Lower heights apply only in listed cases, such as inside a dwelling unit.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="kref2">Ontario</span><span class="kref2">Ontario Building Code 2024</span><span class="kref2">Div. B, 9.8.8.3.(1)</span></div></div>
+</div>
+<div style="margin-top:16px;padding:16px 18px;border-radius:18px;border:1px solid rgba(255,181,71,.6);background:rgba(255,181,71,.1);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between"><span style="font-size:16px;line-height:1.5"><strong>These don’t match.</strong> The drawing is lower than the code’s general minimum for this location.</span><span style="display:flex;flex-wrap:wrap;gap:8px"><span style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:#FFB547;color:#0A2342;font-size:14px;font-weight:600">Ask the project lead</span><span style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--ln2);font-size:14px;font-weight:600">Open sheet A-301</span></span></div>
+</div>
+<p style="margin:14px 0 0;font-size:13px;line-height:1.55;color:var(--tx3);max-width:820px">Sample answer for a building under Part 9 of the 2024 Ontario Building Code, in force since January 1, 2025. Killick AI points you to the source. Your designer, engineer or building official makes the call.</p>
+</div>
+</section>
+
+<section id="plans" class="lq" style="border-bottom:1px solid var(--f1)">
+<div class="wrap" style="padding-top:104px;padding-bottom:104px">
+<p style="margin:0 0 14px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">KILLICK AI OR KILLICK AI PRO</p>
+<h2 class="rv" style="margin:0 0 12px;font-family:'Inter';font-weight:600;font-size:46px;line-height:1.05;letter-spacing:-.035em">What’s included, and what’s Pro.</h2>
+<p style="margin:0 0 36px;font-size:18px;line-height:1.55;color:var(--tx2);max-width:680px">Killick AI comes with every plan, with no usage limit. Killick AI Pro adds drawings, building code and deeper analysis.</p>
+<div style="border-radius:24px;border:1px solid var(--ln2);background:var(--glass);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);overflow:hidden">
+<div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:18px 20px;align-items:end"><span style="font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.1em;color:var(--tx3)">FEATURE</span><span style="text-align:center;font-weight:600">Killick AI</span><span style="text-align:center;font-weight:600;color:var(--amb)">Killick AI Pro</span></div>
+<div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Everyday conversational assistant</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Speech-to-command</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Multilingual assistance</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Email and message drafting</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Leave applications</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Employee policy questions</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Daily operational summaries</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Standard receipt OCR</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Standard invoice extraction</span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Building plan interpretation</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Architectural drawing analysis</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Provincial building code intelligence</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Visual drawing references and snippets</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Drawing revision comparisons</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Cross-document discrepancy detection</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Bulk document processing</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Advanced financial analysis</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div><div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 20px;border-top:1px solid var(--ln);font-size:15px;align-items:center"><span>Predictive project intelligence</span><span style="text-align:center"><span aria-label="Not included" style="color:var(--tx3)">—</span></span><span style="text-align:center"><span aria-label="Included" style="color:var(--acc);font-weight:700">✓</span></span></div>
+<div class="kplrow" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:18px 20px;border-top:1px solid var(--ln2);background:var(--f1);align-items:center"><span style="font-weight:600">Monthly price</span><span style="text-align:center;font-weight:600">Included</span><span style="text-align:center;font-weight:600">From $35<span style="display:block;font-size:12px;font-weight:400;color:var(--tx3)">$35 up to 15 employees · +$2 each after</span></span></div>
+</div>
+</div>
+</section>
+
+
+
+<section class="lq">
+<div class="wrap" style="padding-top:104px;padding-bottom:88px">
+<p style="margin:0 0 14px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">WHERE THE TIME GOES BACK</p>
+<h2 class="rv" style="margin:0 0 36px;font-family:'Inter';font-weight:600;font-size:46px;line-height:1.05;letter-spacing:-.035em">Less chasing. Fewer evenings on admin.</h2>
+<div style="border-radius:28px;border:1px solid var(--ln);background:var(--f1);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);overflow:hidden">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:14px 22px;font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.1em;color:var(--tx3);border-bottom:1px solid var(--f1)"><span>TASK</span><span>TODAY</span><span style="color:var(--amb2)">WITH KILLICK AI</span></div>
+<sc-for list="{{compare}}" as="c" hint-placeholder-count="6"><div class="rv" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:18px 22px;border-bottom:1px solid var(--f1);font-size:15px;line-height:1.5"><span style="font-weight:600">{{c.task}}</span><span style="color:var(--tx3)">{{c.before}}</span><span>{{c.after}}</span></div></sc-for>
+</div>
+</div>
+</section>
+
+<section class="lq">
+<div class="wrap" style="padding-top:40px;padding-bottom:104px">
+<p style="margin:0 0 14px;font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.12em;color:var(--acc)">BUILT WITH GUARDRAILS</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px">
+<sc-for list="{{trust}}" as="t" hint-placeholder-count="3"><div class="rv" style="border-radius:24px;border:1px solid var(--ln);background:var(--f1);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);padding:26px"><h3 style="margin:0 0 8px;font-family:'Inter';font-size:21px;font-weight:600;letter-spacing:-.02em">{{t.t}}</h3><p style="margin:0;font-size:15px;line-height:1.55;color:var(--tx2)">{{t.d}}</p></div></sc-for>
+</div>
+</div>
+</section>
+
+<section class="lq"><div class="wrap" style="padding-top:24px;padding-bottom:96px"><div style="border-radius:32px;border:1px solid var(--ln);background:var(--f1);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.16);padding:48px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between"><div style="max-width:600px"><p style="margin:0 0 10px;font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.12em;color:var(--acc)">NEXT STEP</p><h2 class="skwc" style="--n:8;margin:0;font-family:'Inter';font-weight:600;font-size:38px;letter-spacing:-.035em;line-height:1.08"><span class="skw" style="--i:0">Put</span> <span class="skw" style="--i:1">Killick</span> <span class="skw" style="--i:2">AI</span> <span class="skw" style="--i:3">to</span> <span class="skw" style="--i:4">work</span> <span class="skw" style="--i:5">on</span> <span class="skw" style="--i:6">your</span> <span class="skw" style="--i:7">sites.</span></h2><p style="margin:12px 0 0;font-size:17px;line-height:1.5;color:var(--tx2)">Everyday Killick AI comes with your free 30-day trial and every plan. Add Killick AI Pro when you want answers from your drawings.</p></div><div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start"><a href="Contact.dc.html?intent=trial&amp;topic=ai" class="cta" style="padding:16px 28px;border-radius:999px;font-size:17px">Try Killick AI</a><a href="Pricing.dc.html" style="font-family:'IBM Plex Mono';font-size:14px;color:var(--acc2);text-decoration:none;border-bottom:1px solid var(--ln2);padding-bottom:2px">See pricing →</a></div></div></div></section>
+<footer class="lq" style="border-top:1px solid var(--ln);background:var(--foot);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);font-family:'IBM Plex Mono';font-size:13px;color:var(--tx3)">
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;padding-top:56px;padding-bottom:40px">
+<div style="max-width:300px"><img class="td" src="/assets/f8868858eeb67ee2.png" alt="Site Killick" style="width:132px;height:auto;display:block"><img class="tl" src="/assets/62bde73e22f3f708.png" alt="" style="width:132px;height:auto;display:block"><p style="margin:10px 0 0;line-height:1.6">Leave the site at the site.</p></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:var(--acc)">PRODUCT</span><a href="Platform.dc.html">Platform</a><a href="Financials.dc.html">Financials</a><a href="Hardware.dc.html">Hardware</a><a href="HowItWorks.dc.html">How it works</a><a href="KillickAI.dc.html">Killick AI</a><a href="Pricing.dc.html">Pricing</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:var(--acc)">HELP</span><a href="Contact.dc.html?intent=trial">Start free trial</a><a href="Contact.dc.html?intent=walkthrough">Book a walkthrough</a><a href="HowItWorks.dc.html#onboarding">Onboarding</a><a href="Contact.dc.html">Contact us</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:var(--acc)">TRUST</span><a href="LegalPolicy.dc.html#privacy">Privacy</a><a href="LegalPolicy.dc.html#security">Security</a><a href="LegalPolicy.dc.html#hardware">Hardware warranty</a><a href="LegalPolicy.dc.html#terms">Terms of use</a><a href="Legal.dc.html">All policies</a></div>
+</div>
+<div class="wrap" style="padding-top:20px;padding-bottom:32px;border-top:1px solid var(--f1)">© 2026 Site Killick. Product preview — feature availability is confirmed during your pilot.</div>
+</footer>
+<sc-if value="{{sheetOpen}}" hint-placeholder-val="{{ false }}"><div class="ksheetfs" role="dialog" aria-modal="true" aria-label="Sheet A-501, detail 7" style="background:#F5F7FB">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #E1E7EF;background:#FFFFFF"><button type="button" sc-camel-on-click="{{closeSheet}}" style="min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #D5DDE8;background:#FFFFFF;color:#0B1F3A;font-family:'Inter';font-size:13px;font-weight:600;cursor:pointer">← Back to answer</button><span style="font-family:'IBM Plex Mono';font-size:11px;color:#4A5A70">A-501 · DETAIL 7 · PAGE 42 · REV C</span></div>
+<p style="margin:0;padding:10px 14px;font-size:13px;color:#4A5A70;border-bottom:1px solid #E1E7EF">Your question: “What are the dimensions of the steel finish on the windows in unit 666?”</p>
+<div style="padding:12px"><p style="margin:0 0 8px;font-family:'IBM Plex Mono';font-size:11px;color:#4A5A70">DETAIL 7 · ZOOMED</p><div style="border-radius:10px;overflow:hidden;border:2px solid #E8960C"><svg class="" sc-camel-view-box="556 18 278 206" role="img" aria-label="Sample drawing: sheet A-501, page 42, revision C, with detail 7, window W-3 head and sill, highlighted" style="display:block;width:100%;height:auto;background:#F7F6F0"><rect x="0" y="0" width="850" height="530" fill="#F7F6F0"></rect><rect x="30" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 60h190M60 70h190M90 70v90M100 70v90M60 160h190M60 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 82l110 76M120 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">5</text><text x="70" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WALL SECTION · 1:5</text><rect x="300" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 60h190M330 70h190M360 70v90M370 70v90M330 160h190M330 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 82l110 76M390 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">6</text><text x="340" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">PARAPET · 1:5</text><rect x="570" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 60h190M600 70h190M630 70v90M640 70v90M600 160h190M600 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 82l110 76M660 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">7</text><text x="610" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WINDOW W-3 · HEAD &amp; SILL · 1:5</text><rect x="665" y="82" width="60" height="76" fill="#DCE8F5" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M650 78h90v8h-90zM650 154h90v8h-90z" fill="#E8960C" fill-opacity=".35" stroke="#1B2B44" stroke-width="1.2"></path><path d="M748 78v84M744 78h8M744 162h8" stroke="#1B2B44" stroke-width=".9"></path><text x="756" y="124" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><path d="M665 52v8M725 52v8M665 56h60" stroke="#1B2B44" stroke-width=".9"></path><text x="695" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><text x="610" y="184" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">FIN. HT 86 5/8" FROM SLAB</text><text x="650" y="74" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">18 GA PREFIN. STEEL, CHARCOAL</text><rect x="564" y="24" width="262" height="192" rx="6" fill="none" stroke="#E8960C" stroke-width="4"></rect><rect x="30" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 270h190M60 280h190M90 280v90M100 280v90M60 370h190M60 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 292l110 76M120 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">8</text><text x="70" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">DOOR D-2 · JAMB · 1:5</text><rect x="300" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 270h190M330 280h190M360 280v90M370 280v90M330 370h190M330 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 292l110 76M390 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">9</text><text x="340" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SLAB EDGE · 1:5</text><rect x="570" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 270h190M600 280h190M630 280v90M640 280v90M600 370h190M600 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 292l110 76M660 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">10</text><text x="610" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SOFFIT · 1:5</text><rect x="30" y="440" width="790" height="70" fill="none" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M560 440v70M680 440v70M760 440v70" stroke="#1B2B44" stroke-width="1"></path><text x="44" y="468" font-family="Inter" font-weight="600" font-size="15" fill="#1B2B44">SAMPLE PROJECT · UNIT 666</text><text x="44" y="490" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44" opacity=".8">EXTERIOR DETAILS · WINDOWS AND DOORS · SAMPLE DRAWING</text><text x="572" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">SHEET</text><text x="572" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">A-501</text><text x="692" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">PAGE</text><text x="692" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">42</text><text x="772" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">REV</text><text x="772" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">C</text></svg></div><p style="margin:16px 0 8px;font-family:'IBM Plex Mono';font-size:11px;color:#4A5A70">WHOLE SHEET A-501</p><div class="kwhole" style="border-radius:10px;overflow:hidden;border:1px solid #D5DDE8"><svg class="" sc-camel-view-box="0 0 850 530" role="img" aria-label="Sample drawing: sheet A-501, page 42, revision C, with detail 7, window W-3 head and sill, highlighted" style="display:block;width:100%;height:auto;background:#F7F6F0"><rect x="0" y="0" width="850" height="530" fill="#F7F6F0"></rect><rect x="30" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 60h190M60 70h190M90 70v90M100 70v90M60 160h190M60 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 82l110 76M120 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">5</text><text x="70" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WALL SECTION · 1:5</text><rect x="300" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 60h190M330 70h190M360 70v90M370 70v90M330 160h190M330 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 82l110 76M390 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">6</text><text x="340" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">PARAPET · 1:5</text><rect x="570" y="30" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 60h190M600 70h190M630 70v90M640 70v90M600 160h190M600 170h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 82l110 76M660 158l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="194" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="198" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">7</text><text x="610" y="198" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">WINDOW W-3 · HEAD &amp; SILL · 1:5</text><rect x="665" y="82" width="60" height="76" fill="#DCE8F5" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M650 78h90v8h-90zM650 154h90v8h-90z" fill="#E8960C" fill-opacity=".35" stroke="#1B2B44" stroke-width="1.2"></path><path d="M748 78v84M744 78h8M744 162h8" stroke="#1B2B44" stroke-width=".9"></path><text x="756" y="124" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><path d="M665 52v8M725 52v8M665 56h60" stroke="#1B2B44" stroke-width=".9"></path><text x="695" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44">64 1/4"</text><text x="610" y="184" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">FIN. HT 86 5/8" FROM SLAB</text><text x="650" y="74" font-family="IBM Plex Mono" font-size="8.5" fill="#1B2B44">18 GA PREFIN. STEEL, CHARCOAL</text><rect x="564" y="24" width="262" height="192" rx="6" fill="none" stroke="#E8960C" stroke-width="4"></rect><rect x="30" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M60 270h190M60 280h190M90 280v90M100 280v90M60 370h190M60 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M120 292l110 76M120 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="52" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="52" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">8</text><text x="70" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">DOOR D-2 · JAMB · 1:5</text><rect x="300" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M330 270h190M330 280h190M360 280v90M370 280v90M330 370h190M330 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M390 292l110 76M390 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="322" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="322" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">9</text><text x="340" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SLAB EDGE · 1:5</text><rect x="570" y="240" width="250" height="180" fill="none" stroke="#1B2B44" stroke-width="1" opacity=".55"></rect><path d="M600 270h190M600 280h190M630 280v90M640 280v90M600 370h190M600 380h190" stroke="#1B2B44" stroke-width="1.3" fill="none" opacity=".7"></path><path d="M660 292l110 76M660 368l110 -76" stroke="#1B2B44" stroke-width=".6" opacity=".35"></path><circle cx="592" cy="404" r="11" fill="none" stroke="#1B2B44" stroke-width="1"></circle><text x="592" y="408" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44">10</text><text x="610" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".8">SOFFIT · 1:5</text><rect x="30" y="440" width="790" height="70" fill="none" stroke="#1B2B44" stroke-width="1.2"></rect><path d="M560 440v70M680 440v70M760 440v70" stroke="#1B2B44" stroke-width="1"></path><text x="44" y="468" font-family="Inter" font-weight="600" font-size="15" fill="#1B2B44">SAMPLE PROJECT · UNIT 666</text><text x="44" y="490" font-family="IBM Plex Mono" font-size="10" fill="#1B2B44" opacity=".8">EXTERIOR DETAILS · WINDOWS AND DOORS · SAMPLE DRAWING</text><text x="572" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">SHEET</text><text x="572" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">A-501</text><text x="692" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">PAGE</text><text x="692" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">42</text><text x="772" y="462" font-family="IBM Plex Mono" font-size="9" fill="#1B2B44" opacity=".7">REV</text><text x="772" y="492" font-family="Inter" font-weight="700" font-size="20" fill="#1B2B44">C</text></svg></div></div></div></sc-if>
+<div class="skai" style="position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:12px;max-width:calc(100vw - 40px)">
+<sc-if value="{{skOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-label="Ask Killick AI" style="width:380px;max-width:100%;height:560px;max-height:calc(100dvh - 120px);display:flex;flex-direction:column;border-radius:26px;border:1px solid var(--ln2);background:var(--solid);backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);box-shadow:0 30px 80px var(--sh);overflow:hidden;color:var(--tx)">
+<div style="display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--ln)">
+<span class="skorb" style="width:30px;height:30px;flex:none"></span>
+<div style="flex:1;min-width:0"><div style="font-size:15px;font-weight:600">Killick AI</div><div style="font-size:12px;color:var(--tx3)">Answers about Site Killick, any time</div></div>
+<button type="button" sc-camel-on-click="{{skToggleChat}}" aria-label="Close chat" style="width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:var(--f1);color:var(--tx);cursor:pointer;font-size:18px;line-height:1">×</button>
+</div>
+<div ref="{{skListRef}}" style="flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{skMsgs}}" as="m" hint-placeholder-count="1">
+<sc-if value="{{m.ai}}" hint-placeholder-val="{{ true }}"><div style="align-self:flex-start;max-width:88%;padding:11px 14px;border-radius:18px 18px 18px 6px;background:var(--f2);border:1px solid var(--ln);font-size:14px;line-height:1.5">{{m.t}}<sc-if value="{{m.hasLinks}}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"><sc-for list="{{m.links}}" as="x" hint-placeholder-count="1"><a href="{{x.href}}" style="padding:5px 10px;border-radius:999px;background:#FFB547;color:#0A2342;text-decoration:none;font-size:12px;font-weight:600">{{x.label}} →</a></sc-for></div></sc-if></div></sc-if>
+<sc-if value="{{m.me}}" hint-placeholder-val="{{ false }}"><div style="align-self:flex-end;max-width:85%;padding:11px 14px;border-radius:18px 18px 6px 18px;background:#1F5FA8;color:#FFFFFF;font-size:14px;line-height:1.5">{{m.t}}</div></sc-if>
+</sc-for>
+<sc-if value="{{skTyping}}" hint-placeholder-val="{{ false }}"><div class="sktype" aria-label="Killick AI is typing" style="align-self:flex-start;padding:12px 16px;border-radius:18px;background:var(--f2);border:1px solid var(--ln);display:flex;gap:5px"><i></i><i></i><i></i></div></sc-if>
+</div>
+<div style="display:flex;gap:6px;overflow-x:auto;padding:0 16px 10px;scrollbar-width:none"><sc-for list="{{skSugs}}" as="g" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{g.ask}}" style="flex:none;padding:7px 12px;border-radius:999px;border:1px solid var(--ln2);background:var(--f1);color:var(--tx);font-size:12px;cursor:pointer;white-space:nowrap">{{g.q}}</button></sc-for></div>
+<form sc-camel-on-submit="{{skSubmit}}" style="display:flex;gap:8px;padding:12px;border-top:1px solid var(--ln)">
+<label for="skq" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ask Killick AI a question</label>
+<input id="skq" value="{{skInput}}" sc-camel-on-change="{{skOnInput}}" placeholder="Ask about pricing, features, hardware…" autocomplete="off" style="flex:1;min-width:0;height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--ln2);background:var(--f1);color:var(--tx);font-size:14px">
+<button type="submit" aria-label="Send" style="width:44px;height:44px;flex:none;border-radius:50%;border:0;background:#FFB547;color:#0A2342;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+</form>
+</div>
+</sc-if>
+<button type="button" sc-camel-on-click="{{skToggleChat}}" aria-label="{{skBtnLabel}}" class="skbtn" style="display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px 8px 8px;border-radius:999px;border:1px solid var(--ln2);background:var(--glass);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:0 14px 40px var(--sh);color:var(--tx);cursor:pointer;font-family:'Inter';font-size:15px;font-weight:600"><span class="skorb" style="width:36px;height:36px"></span>{{skBtnLabel}}</button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:4100}}">
+class Component extends DCLogic {
+  skMotion(){ try {
+    if (window.__skMotion) return; window.__skMotion = 1;
+    const doc = document.documentElement;
+    const mq = q => { try { return matchMedia(q).matches; } catch (e) { return false; } };
+    if (mq('(prefers-reduced-motion: reduce)')) return;
+    const cl = v => Math.min(1, Math.max(0, v));
+    let on = false, els = [], heads = [], stories = [], lastScan = 0;
+    const real = () => innerHeight < doc.scrollHeight - 80;
+    const skip = el => el.closest('header, footer, .skai, [role=dialog], .hero-stage, .ksheetfs, .skwc, [data-skno]');
+    const inSticky = el => { let p = el.parentElement; while (p && p !== document.body) { const s = getComputedStyle(p); if (s.position === 'sticky' || s.position === 'fixed') return true; p = p.parentElement; } return false; };
+    const scan = () => {
+      lastScan = Date.now();
+      const set = new Set();
+      document.querySelectorAll('.rv, section .wrap > *, section [style*="grid-template-columns"] > *, section ol > li, section ul > li.skc').forEach(el => {
+        if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE' || el.tagName === 'BR' || skip(el)) return;
+        if (el.offsetHeight < 8) return;
+        set.add(el);
+      });
+      const list = [];
+      set.forEach(el => { let inner = false; for (const o of set) { if (o !== el && el.contains(o)) { inner = true; break; } } if (!inner && !inSticky(el)) list.push(el); });
+      els.forEach(el => { if (list.indexOf(el) < 0) { el.classList.remove('skj'); el.style.removeProperty('--rv'); } });
+      els = list;
+      heads = Array.prototype.slice.call(document.querySelectorAll('.skwc'));
+      stories = Array.prototype.slice.call(document.querySelectorAll('.sk-anim .story'));
+    };
+    const frame = () => {
+      const vh = innerHeight || 800;
+      const tops = els.map(el => el.getBoundingClientRect().top);
+      const vals = els.map((el, i) => {
+        let k = 0; const prev = el.previousElementSibling;
+        if (prev && els.indexOf(prev) >= 0) { let s = prev, n = 0; while (s && Math.abs(s.getBoundingClientRect().top - tops[i]) < 6 && n < 6) { k++; n++; s = s.previousElementSibling; } }
+        return cl((vh - tops[i] - k * 46) / (vh * 0.26));
+      });
+      els.forEach((el, i) => { const v = vals[i]; if (v >= 1) { if (el.classList.contains('skj')) { el.classList.remove('skj'); el.style.removeProperty('--rv'); } } else { el.style.setProperty('--rv', v.toFixed(3)); if (!el.classList.contains('skj')) el.classList.add('skj'); } });
+      heads.forEach(h => { const r = h.getBoundingClientRect(); h.style.setProperty('--sp', cl((vh - r.top) / (vh * 0.5)).toFixed(3)); });
+      stories.forEach(s => { const r = s.getBoundingClientRect(); s.style.setProperty('--sp', cl(-r.top / Math.max(1, r.height - vh)).toFixed(3)); });
+    };
+    let raf = 0;
+    const tick = () => { raf = 0; if (!on) return; if (Date.now() - lastScan > 900) scan(); frame(); };
+    const req = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    const start = () => {
+      const want = real();
+      if (want === on) { if (on) req(); return; }
+      on = want;
+      if (on) { doc.classList.add('skm'); scan(); frame(); }
+      else { doc.classList.remove('skm'); els.forEach(el => { el.classList.remove('skj'); el.style.removeProperty('--rv'); }); els = []; }
+    };
+    addEventListener('scroll', req, { passive: true });
+    addEventListener('resize', () => { start(); req(); });
+    start(); setTimeout(start, 60); setTimeout(start, 600); setTimeout(start, 1600);
+
+    /* smooth wheel scrolling: desktop mouse and trackpad only, never inside a scrolling panel */
+    if (mq('(hover: hover) and (pointer: fine)')) {
+      let target = scrollY, cur = scrollY, moving = false, last = 0;
+      const canScroll = (el, dy) => {
+        while (el && el !== document.body && el !== doc) {
+          if (el.hasAttribute && el.hasAttribute('data-lenis-prevent')) return true;
+          const s = getComputedStyle(el);
+          if (/(auto|scroll)/.test(s.overflowY) && el.scrollHeight > el.clientHeight + 1) { if (dy < 0 ? el.scrollTop > 0 : el.scrollTop + el.clientHeight < el.scrollHeight - 1) return true; }
+          el = el.parentElement;
+        }
+        return false;
+      };
+      const step = () => {
+        cur += (target - cur) * 0.12;
+        if (Math.abs(target - cur) < 0.5) { cur = target; moving = false; }
+        last = Math.round(cur); scrollTo(0, cur);
+        if (moving) requestAnimationFrame(step);
+      };
+      addEventListener('wheel', e => {
+        if (!on || e.ctrlKey || e.metaKey || e.defaultPrevented || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+        if (canScroll(e.target, e.deltaY)) return;
+        e.preventDefault();
+        if (!moving) { target = cur = scrollY; }
+        const d = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
+        target = Math.max(0, Math.min(doc.scrollHeight - innerHeight, target + d));
+        if (!moving) { moving = true; requestAnimationFrame(step); }
+      }, { passive: false });
+      addEventListener('scroll', () => { if (moving && Math.abs(scrollY - last) > 3) { moving = false; } if (!moving) { target = cur = scrollY; } }, { passive: true });
+      addEventListener('keydown', () => { moving = false; });
+      addEventListener('mousedown', () => { moving = false; });
+    }
+  } catch (e) {} }
+  skInit(){ this.skMotion(); try { if (!window.__skDodge) { window.__skDodge = 1; let raf = 0; const run = () => { raf = 0; const box = document.querySelector('.skai'); const btn = box && box.querySelector('.skbtn'); if (!btn) return; if (box.querySelector('[role=dialog]')) { box.classList.remove('skdodge'); return; } const c = btn.getBoundingClientRect(); let hit = false; document.querySelectorAll('a.cta, button.cta, button[type=submit], .hwbuy a, aside a.ghost').forEach(el => { if (hit || box.contains(el)) return; const r = el.getBoundingClientRect(); if (r.width && r.bottom > c.top - 8 && r.top < c.bottom + 8 && r.right > c.left - 8 && r.left < c.right + 8) hit = true; }); box.classList.toggle('skdodge', hit); }; const go = () => { if (!raf) raf = requestAnimationFrame(run); }; addEventListener('scroll', go, { passive: true }); addEventListener('resize', go); setInterval(go, 800); go(); } } catch (e) {} try { if (!window.__skPol) { window.__skPol = 1; document.addEventListener('click', e => { const a = e.target && e.target.closest && e.target.closest('a[href]'); if (!a) return; const h = a.getAttribute('href') || ''; if (h.indexOf('LegalPolicy') !== 0) return; const v = JSON.stringify({ id: (h.split('#')[1] || ''), at: Date.now() }); try { sessionStorage.setItem('sk-policy', v); } catch (x) {} try { localStorage.setItem('sk-policy', v); } catch (x) {} }, true); } } catch (e) {} try { if (!window.__skIntent) { window.__skIntent = 1; document.addEventListener('click', e => { const a = e.target && e.target.closest && e.target.closest('a[href]'); if (!a) return; const h = a.getAttribute('href') || ''; if (h.indexOf('Contact') !== 0) return; const q = (h.split('?')[1] || '').split('#')[0]; const sp = new URLSearchParams(q); const v = JSON.stringify({ intent: sp.get('intent') || '', topic: sp.get('topic') || '', at: Date.now() }); try { sessionStorage.setItem('sk-intent', v); } catch (x) {} try { localStorage.setItem('sk-intent', v); } catch (x) {} }, true); } } catch (e) {} try { const t = localStorage.getItem('sk-theme'); if (t && document.documentElement.getAttribute('data-theme') !== t) { document.documentElement.setAttribute('data-theme', t); setTimeout(() => this.forceUpdate(), 0); } } catch (e) {} }
+  skLight(){ try { return document.documentElement.getAttribute('data-theme') === 'light'; } catch (e) { return false; } }
+  skToggle(){ const l = !this.skLight(); try { document.documentElement.setAttribute('data-theme', l ? 'light' : 'dark'); localStorage.setItem('sk-theme', l ? 'light' : 'dark'); } catch (e) {} this.forceUpdate(); }
+  skKB(){ return [
+    { k:['hi','hello','hey','good morning'], t:'Hi! What would you like to know about Site Killick?' },
+    { k:['thanks','thank you','cheers'], t:'You’re welcome! Anything else I can help with?' },
+    { k:['what is','site killick','what does','about','overview','explain'], t:'Site Killick is one app for running construction sites: crew and time, projects and tasks, people, safety, payroll, expenses, invoicing and reports, with Killick AI on every screen. It works on the web, on tablets and on phones.', l:[['Tour the platform','Platform.dc.html']], s:['What does it cost?','Which roles use it?','What hardware is there?'] },
+    { k:['price','pricing','cost','how much','plan','subscription','per employee','base','expensive','cheap','band'], t:'Every plan includes every core feature. For teams of up to 25 people, you pay a $199 platform fee plus $25 for each of your first 10 employees and $15 for each employee from 11 to 25. So 12 people is $479 a month and 25 people is $674. For more than 25 people, book a consultation and we’ll put together special pricing for you. Tell me your headcount and I’ll work it out, e.g. “How much for 20 employees?”', l:[['Open the price calculator','Pricing.dc.html']], s:['How much for 20 employees?','What do I get with an annual plan?','What is the onboarding fee?'] },
+    { k:['billing cycle','billing period','invoice cycle','invoicing cycle','billing date','custom billing','net 30','quarterly','pay monthly','monthly payments','commitment','contract'], t:'Billing cycles can be set up to suit you. Monthly and yearly are standard, but invoicing cycles vary, so we’ll match yours. You can also pay month by month at the yearly rate, with the welcome bonus, on a 12-month commitment. Just tell us what works when you sign up.', l:[['Ask the team','Contact.dc.html']], s:['What does it cost?','What do I get with an annual plan?'] },
+    { k:['add-on','addon','add on','extras','annual','yearly','bonus','onboarding fee','processing fee','fee','tool tags free'], t:'Every core feature is included in every plan. The one optional add-on is Killick AI Pro, which answers from your drawings, specs and building code: $35 a month for up to 15 employees, then $2 for each additional employee. Monthly plans pay a one-time $525 project processing and onboarding fee. Every plan includes 2 free Killick Passes. Annual plans also choose a welcome bonus worth $525: 15 free Killick Tethers or the onboarding fee waived.', l:[['See the plans','Pricing.dc.html']], s:['How much for 25 employees?','What hardware is there?'] },
+    { k:['demo','trial','free','30 day','30-day','try it','test'], t:'You can start a free 30-day trial with your own crews and sites, or book a guided walkthrough with our team. Both start from the same short form.', l:[['Start free trial','Contact.dc.html']], s:['What does it cost?','How long does setup take?'] },
+    { k:['lock','price lock','hold my price','hold the price'], t:'On the Pricing page, set your team size, billing and options, then choose “Save my quote”. Your quote comes with you to the contact form, so the team can send it to you in writing.', l:[['Go to pricing','Pricing.dc.html']] },
+    { k:['hardware','badge','nfc','guard tag','tool tag','gateway','device','sensor','tag','tether','lookout','helm'], t:'Every plan includes 2 Killick Pass NFC badges for one-tap clock-in; extra Passes are $50 each. Every device comes with free replacement within 3 years. Optional hardware, bought once: the Killick Tether Tool Tag ($35, or $30 each in packs of 20) for tools and job boxes, the Killick Lookout Guard Tag ($110, or $99 each in packs of 10) with its own cellular and GPS for high-value assets, and the Killick Helm Fleet Gateway ($175, or $150 each in packs of 10) for engine hours, fuel and trips. Annual plans can take 15 Tethers free.', l:[['See hardware prices','Pricing.dc.html'],['How it works','Hardware.dc.html']], s:['What do I get with an annual plan?','How do crews clock in?'] },
+    { k:['clock','attendance','timesheet','punch','geofence','live map','schedule','time off','overtime','late'], t:'Crews clock in with a badge tap. The live map uses geofences to show who’s on site, late or away. Timesheets build themselves, overtime and missing punches are flagged before the lock, and the schedule shows gaps and double-bookings.', l:[['See Time & crew','Platform.dc.html#crew']], s:['How does payroll work?','What hardware is there?'] },
+    { k:['payroll','pay run','cpp','ei ','deduction','stub','pay schedule','wages','salary'], t:'Payroll runs from locked timesheets. Canadian deductions (CPP, EI and income tax) are worked out, employees review their stubs, and you approve the whole run in one step. Payroll can be exported to CSV.', l:[['See Payroll','Platform.dc.html#money']] },
+    { k:['safety','hazard','emergency','inspection','toolbox','incident','corrective','certificate','whmis','orientation','evacuat'], t:'The Safety Center has an emergency mode with a live headcount, site readiness scores, inspections, hazard reports, corrective actions, toolbox talks with digital sign-off, and reminders before certificates expire.', l:[['See the Safety Center','Platform.dc.html#safety']] },
+    { k:['invoice','estimate','sales order','payment','get paid','overdue','progress claim','quote'], t:'Estimates become sales orders, then invoices and payments. You see what’s invoiced, collected, waiting and overdue, and Killick AI can draft the chase email for you.', l:[['See Sales & invoicing','Platform.dc.html#sales']] },
+    { k:['expense','receipt','bill','supplier','claim','reimburse'], t:'Expense claims arrive with automatic checks (over the limit, duplicates, missing receipts), so you can approve every clean claim in one tap. Supplier bills are matched to purchase orders and jobs.', l:[['See Expenses','Platform.dc.html#money']] },
+    { k:['project','task','building','floor','purchase order','material','equipment','delivery','stock'], t:'Projects show progress by building and floor, plus the budget used. Tasks move from open to in review to done, and purchase orders, deliveries, materials and equipment all link back to the job.', l:[['See Projects & work','Platform.dc.html#work']] },
+    { k:['report','job cost','budget','forecast','profit','margin'], t:'Job cost by project compares budget, spent, committed and forecast, and warns you when a project spends ahead of its progress. There’s also a report library and a report builder.', l:[['See Reports','Platform.dc.html#reports']] },
+    { k:['killick ai','artificial','voice','speech','language','ocr','draft','assistant','summar',' ai'], t:'Killick AI works on every screen and is included in every plan with no usage limit: speech to command in 90+ languages, questions about the record you’re viewing, drafted emails and messages, reading dockets and receipts, daily summaries and reports. Answers from your drawings, specs and building code come with Killick AI Pro: $35 a month for up to 15 employees, then $2 for each additional employee. A person always approves.', l:[['Explore Killick AI','KillickAI.dc.html']] },
+    { k:['role','foreman','supervisor','owner','manager','worker','labourer','subcontractor','operator','hr','bookkeeper','superintendent','lead hand'], t:'Site Killick covers 15 roles, from owners and project managers to foremen, lead hands, workers, subcontractors and equipment operators. Each one sees what they need and nothing they don’t.', l:[['See it by role','HowItWorks.dc.html']] },
+    { k:['phone','mobile','tablet','ios','android','iphone','ipad','gloves'], t:'Every screen has a phone version built for gloves and sunlight, plus tablet and desktop layouts, in light and dark.' },
+    { k:['data','privacy','secure','security','permission','gdpr','pipeda','safe'], t:'Every person, and Killick AI, only sees what their role allows, and nothing is changed without a person approving it. Full data-handling details are shared during your walkthrough.', l:[['Legal & policies','Legal.dc.html']] },
+    { k:['integrat','quickbooks','xero','sage','export','csv','api','connect'], t:'Payroll and reports export to CSV, and T4 slips come with the XML file for CRA online filing. There is no built-in accounting-software sync today. Tell us what you use and we’ll cover how your data gets there in your walkthrough.', l:[['Ask the team','Contact.dc.html']] },
+    { k:['setup','set up','onboard','implementation','how long','get started','rollout'], t:'Getting started: we set up your sites and crews, issue badges and train each role. Exact timelines are planned with you in your pilot.', l:[['Start free trial','Contact.dc.html']] },
+    { k:['contact','talk to','human','person','sales','call me','support','help desk'], t:'Happy to connect you with the team. The form takes a minute, and we’ll reply to set up your walkthrough.', l:[['Contact the team','Contact.dc.html']] }
+  ]; }
+  skTiers(){
+    const P = this.props || {};
+    return [[10, 25], [25, 15], [50, 10], [100, 7.5], [Infinity, P.perExtra ?? 7]];
+  }
+  skPrice(n){
+    const P = this.props || {};
+    n = Math.floor(n || 0);
+    if (n <= 0) return 0;
+    let total = P.platformFee ?? 199, from = 0;
+    for (const [top, rate] of this.skTiers()) { if (n <= from) break; total += (Math.min(n, top) - from) * rate; from = top; }
+    return Math.round(total);
+  }
+  skAnswer(q){
+    const s = ' ' + q.toLowerCase() + ' ';
+    const num = s.match(/(\d{1,4})/);
+    if (num && /(price|pricing|cost|how much|\$|pay for|employees|people|workers|crew|staff)/.test(s)) {
+      const n = parseInt(num[1], 10); const p = this.skPrice(n);
+      if (n > 25) return { t: 'For ' + n + ' employees we offer special pricing, built around your crews, sites and billing cycle. Book a consultation and we’ll put it together with you. Every core feature is included, and the free 30-day trial still applies.', l:[['Book a consultation','Contact.dc.html?intent=walkthrough&topic=pricing&n=' + n]], s:['How much for 20 employees?','What do I get with an annual plan?','How does the free trial work?'] };
+      return { t: 'For ' + n + ' employee' + (n === 1 ? '' : 's') + ' it’s $' + p.toLocaleString('en-CA') + ' CAD a month before tax, about $' + (n ? (p / n).toFixed(2) : '0') + ' per employee, with every core feature included. 2 Killick Passes are free, and annual plans add a $525 welcome bonus: 15 free Killick Tethers or onboarding waived.', l:[['Fine-tune it in the calculator','Pricing.dc.html']], s:['What do I get with an annual plan?','What is the onboarding fee?','How does the free trial work?'] };
+    }
+    let best = null, score = 0;
+    this.skKB().forEach(e => { let sc = 0; e.k.forEach(k => { if (s.indexOf(k) >= 0) sc += k.length > 3 ? 2 : 1; }); if (sc > score) { score = sc; best = e; } });
+    if (best) return { t: best.t, l: best.l || [], s: best.s || ['What does it cost?','What hardware is there?','How does the free trial work?'] };
+    return { t: 'I’m not sure about that one yet. I can help with pricing, hardware, features, roles, Killick AI or starting a free trial, or you can ask our team directly.', l:[['Ask the team','Contact.dc.html']], s:['What does it cost?','What can Killick AI do?','Which roles use it?'] };
+  }
+  skAsk(q){
+    q = (q || '').trim(); if (!q) return;
+    const st = this.state || {}; const hello = { r:'ai', t:'Hi, I’m Killick AI. Ask me anything about Site Killick: pricing, hardware, features, or how the free trial works.' };
+    const msgs = (st.skMsgs || [hello]).concat([{ r:'me', t:q }]);
+    this.setState({ skMsgs: msgs, skInput: '', skTyping: true }, () => this.skScroll());
+    setTimeout(() => { const a = this.skAnswer(q); this.setState({ skMsgs: msgs.concat([{ r:'ai', t:a.t, l:a.l }]), skTyping: false, skSugs: a.s }, () => this.skScroll()); }, 650);
+  }
+  skScroll(){ try { const el = this.skList; if (el) el.scrollTop = el.scrollHeight; } catch (e) {} }
+  skVals(){
+    const st = this.state || {}; const light = this.skLight();
+    const msgs = st.skMsgs || [{ r:'ai', t:'Hi, I’m Killick AI. Ask me anything about Site Killick: pricing, hardware, features, or how the free trial works.' }];
+    return {
+      toggleTheme: () => this.skToggle(), isLight: light, isDark: !light, themeLabel2: light ? 'Switch to dark mode' : 'Switch to light mode',
+      skOpen: !!st.skOpen, skToggleChat: () => this.setState({ skOpen: !st.skOpen }, () => this.skScroll()), skBtnLabel: st.skOpen ? 'Close Killick AI' : 'Ask Killick AI',
+      skMsgs: msgs.map(m => ({ t: m.t, me: m.r === 'me', ai: m.r !== 'me', links: (m.l || []).map(x => ({ label: x[0], href: x[1] })), hasLinks: !!(m.l && m.l.length) })),
+      skTyping: !!st.skTyping, skInput: st.skInput || '', skOnInput: e => this.setState({ skInput: e.target.value }),
+      skSubmit: e => { e.preventDefault(); this.skAsk((this.state || {}).skInput || ''); },
+      skSugs: (st.skSugs || ['How much for 25 employees?','What hardware do I need?','How does the free trial work?','What can Killick AI do?']).map(q => ({ q, ask: () => this.skAsk(q) })),
+      skListRef: el => { this.skList = el; },
+      mnavKey: e => { if (e.key === 'Escape') { const d = e.currentTarget; if (d && d.open) { d.open = false; const sm = d.querySelector('summary'); if (sm) sm.focus(); } } }
+    };
+  }
+  renderVals(){ const v = this._rv() || {}; const w = this.skVals(); for (const k in w) v[k] = w[k]; return v; }
+
+  componentDidMount() { this.skInit(); try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches && innerHeight < document.documentElement.scrollHeight * 0.7) document.body.classList.add('sk-anim'); } catch (e) {} }
+  constructor(p){ super(p); this.state = { f: 'plans', sheet: false }; }
+  _rv() {
+    const P = { bg:'#0B1F3A', fg:'#FFFFFF', bc:'#0B1F3A' }, S = { bg:'#FFFFFF', fg:'#0B1F3A', bc:'#D5DDE8' };
+    const F = [
+      { id:'plans', name:'Drawings', short:'Answers from your plans, with the page', where:'Mobile · Site superintendent', saves:'NO FLIPPING THROUGH 186 SHEETS',
+        desc:'Upload the drawings and specs when you set up a project. Then ask about any detail on site and get the answer in seconds, with the sheet, detail and page it came from so you can check it.',
+        ask:'What are the dimensions of the steel finish on the windows in unit 666?', answer:'Unit 666 uses window type W-3. Here are the steel finish dimensions:', fields:[['Window type','W-3 · fixed + awning'],['Steel finish','18 ga (0.048 in) prefinished galvanized steel, charcoal'],['Opening','64 1/4 in × 64 1/4 in'],['Steel finish height','86 5/8 in from the slab, matching the window and patio door height'],['Reference','Sheet A-501 · Detail 7 · page 42']], actions:[['Open sheet A-501',P],['Pin to task',S]], source:'Drawings · A-501 Detail 7 · Spec 07 62 00 · example' },
+      { id:'voice', name:'Voice', short:'Speech to command, hands-free', where:'Mobile · Foreman', voice:true, saves:'NO TYPING ON SITE',
+        desc:'Hold the mic and say what you need. Killick AI turns it into the right record or action, which is ideal with gloves on or a phone in one hand.',
+        ask:'Log two hours overtime for Crew 4 today and let the PM know.', answer:'Done. I added 2 h overtime to Crew 4’s timesheet for today, marked for supervisor review, and drafted a note to Wendy.', actions:[['Approve',P],['Edit',S]], source:'Timesheets · Crew 4 · Tower B' },
+      { id:'lang', name:'Multiple languages', short:'Ask in your own language', where:'Mobile · Lead hand', voice:true, saves:'ONE CREW, ANY LANGUAGE',
+        desc:'Workers can ask and get answers in any of 90+ languages. Records stay in your company language, so the office never needs a translator.',
+        ask:'¿Quién tiene el nivel láser 14?', answer:'Lo tiene J. Diaz en Tower B desde las 07:20. — (EN: J. Diaz has it at Tower B since 07:20.)', actions:[['Ask J. Diaz to return it',P],['Show history',S]], source:'Tool custody · Laser level #14' },
+      { id:'anywhere', name:'Ask anywhere, on the spot', short:'Context-aware on every screen', where:'Desktop · Fleet screen', saves:'NO DIGGING THROUGH TABS',
+        desc:'An “Ask Killick” button sits on every screen. It already knows what you’re looking at, so you can ask about the record in front of you.',
+        ask:'Why is EX-04 flagged?', answer:'EX-04 is at 1,982 of 2,000 engine hours, so service is due within about two working days. The last service was 14 Oct; no open defects.', actions:[['Book service',P],['Open record',S]], source:'Fleet · Excavator EX-04' },
+      { id:'agent', name:'Draft a message', short:'Emails and messages, drafted from your records', where:'Desktop · Project manager', saves:'FOLLOW-UPS WRITTEN FOR YOU',
+        desc:'Ask Killick AI to write the email, chase the subcontractor or message the crew. It drafts with the facts from your records and waits for your approval before anything is sent.',
+        ask:'Reply to the concrete supplier about today’s late delivery and propose Thursday 7am instead.', answer:'Draft ready: “Hi Maria, today’s 08:00 pour delivery for Tower B arrived at 10:40, so we’ve rescheduled. Could you confirm Thursday 07:00 for the remaining 12 m³? Thanks, Wendy.”', actions:[['Send',P],['Edit',S],['Discard',S]], source:'Deliveries · Docket #4471 · Tower B' },
+      { id:'ocr', name:'Paperwork', short:'Receipts, dockets, invoices, certificates', where:'Mobile · Site superintendent', saves:'NO RETYPING PAPER', attach:'Receipt.jpg',
+        desc:'Snap a photo of a receipt, delivery docket, invoice or certificate. Killick AI reads it, pulls out the tax and total, and fills in the record for you to review.',
+        ask:'Add this receipt. Crew lunch after the Level 5 pour.', answer:'I read the receipt and filled in the expense claim:', fields:[['Merchant','Corner Diner · Mississauga, ON'],['Date','Nov 6, 2026 · 12:41'],['Subtotal','CA$85.31'],['HST 13%','CA$11.09'],['Total','CA$96.40'],['Project','E2E Tower A · Meals']], actions:[['Review entry',P],['Retake photo',S]], source:'Receipt photo · read by Killick AI' },
+      { id:'summary', name:'Daily summaries', short:'What needs you, in one answer', where:'Desktop · Owner', saves:'ONE READ, NOT TEN APPS',
+        desc:'Ask what needs your attention and get a short list across every site, people, safety, tools and fleet, each item linked to its record.',
+        ask:'What needs me today?', answer:'Three things: (1) approve invoice #2291 (already checked by the PM), (2) the overtime trend at Site 3 is up for the third week, (3) Grinder #3 has been missing since yesterday. Everything else is handled.', actions:[['Open the 3 items',P]], source:'Owner summary · all sites' },
+      { id:'reports', name:'Reports & paperwork', short:'Client reports and logs drafted', where:'Desktop · Project manager', saves:'REPORTS DRAFTED FROM RECORDS',
+        desc:'Weekly client reports, daily logs and incident write-ups are drafted from what actually happened on site, with photos and sources attached.',
+        ask:'Draft this week’s client report for Tower B.', answer:'Draft ready: 4 sections (progress, schedule, safety, next week) with 9 photos attached. One item needs your input: the revised pour date.', actions:[['Review draft',P],['Export PDF',S]], source:'Work records · Tower B · Week 48' }
+    ];
+    const ORDER = ['plans','ocr','voice','lang','anywhere','agent','summary','reports']; F.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
+    const cur = this.state.f;
+    const feats0 = F.map((f, i) => { const on = f.id === cur; return { n: String(i + 1).padStart(2,'0'), name: f.name, short: f.short, on: on ? 'true' : 'false', pick: () => this.setState({ f: f.id }),
+      bg: on ? 'rgba(255,181,71,.14)' : 'var(--f1)', bc: on ? '#FFB547' : 'var(--ln)', ibg: on ? '#FFB547' : 'rgba(127,212,255,.14)', ifg: on ? '#0A2342' : 'var(--acc2)' }; });
+    const feats = feats0.slice(0, 3), feats2 = feats0.slice(3);
+    const s = F.find(f => f.id === cur) || F[0];
+    const sel = { ...s, tier: s.id === 'plans' ? 'KILLICK AI PRO' : 'INCLUDED IN EVERY PLAN', voice: !!s.voice, hasAttach: !!s.attach, hasFields: !!s.fields, fields: (s.fields || []).map(x => ({ k: x[0], v: x[1] })), actions: s.actions.map(a => ({ t: a[0], ...a[1] })) };
+    return {
+      feats, feats2, sel,
+      sheetOpen: !!this.state.sheet, noSheet: !this.state.sheet,
+      openSheet: () => this.setState({ sheet: true }), closeSheet: () => this.setState({ sheet: false }),
+      steps: [
+        { n:'1', k:'ASK', t:'Speak, type or snap', d:'Ask in plain words in any of 90+ languages, by voice, by text, or by sending a photo of a document.', bg:'rgba(127,212,255,.16)', fg:'var(--acc2)' },
+        { n:'2', k:'UNDERSTAND', t:'It reads your records', d:'Killick AI looks across people, work, safety, tools and fleet, only within what your role is allowed to see.', bg:'rgba(127,212,255,.16)', fg:'var(--acc2)' },
+        { n:'3', k:'PREPARE', t:'It does the legwork', d:'It answers with the source attached, or prepares the record, the email, the message or the report.', bg:'rgba(127,212,255,.16)', fg:'var(--acc2)' },
+        { n:'4', k:'APPROVE', t:'You make the call', d:'Nothing is sent, filed or changed until a person approves it. One tap, and it’s done.', bg:'#FFB547', fg:'#0A2342' }
+      ],
+      compare: [
+        { task:'Finding who has a tool', before:'Calls and group-chat messages until someone answers', after:'One question; the custodian, site and time come back instantly' },
+        { task:'Filing a delivery docket', before:'Paper in a truck cab, retyped at the office later', after:'Photo on site; fields read and matched to the job' },
+        { task:'Chasing a late supplier', before:'Look up the PO, write the email from scratch', after:'Ask for a reply; the draft arrives with the facts filled in' },
+        { task:'Start-of-day check-in', before:'Open every app and spreadsheet to see what’s wrong', after:'“What needs me today?” gets a short, linked list' },
+        { task:'Weekly client report', before:'An evening of copying photos and notes', after:'A draft built from the week’s records, ready to review' },
+        { task:'Crew in different languages', before:'Rely on whoever can translate', after:'Everyone asks and hears back in their own language' }
+      ],
+      trust: [
+        { t:'A person always approves', d:'Killick AI prepares; it never sends, files or changes a record without a human tapping approve.' },
+        { t:'Every answer shows its source', d:'Answers link back to the record, photo or document they came from, so you can check in one tap.' },
+        { t:'Sees only what you can see', d:'It works within each person’s role and permissions. A worker can’t ask about payroll.' }
+      ]
+    };
+  }
+}
+</script>
+
+
+</body></html>
